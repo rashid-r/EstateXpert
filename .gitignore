@@ -1,0 +1,54 @@
+# Build results
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+*.dll
+*.pdb
+*.exe
+
+# Visual Studio
+.vs/
+.vscode/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# NuGet
+*.nupkg
+*.snupkg
+**/packages/*
+*.nuget.props
+*.nuget.targets
+project.assets.json
+project.nuget.cache
+
+# User-specific files
+*.rsuser
+*.suo
+*.user
+
+# Logs
+*.log
+logs/
+
+# Database files
+*.mdf
+*.ldf
+*.db
+*.sqlite
+
+# Temporary files
+*.tmp
+*.temp
+*~
+~$*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Application settings (keep template, ignore actual config)
+appsettings.Development.json
+appsettings.Production.json
