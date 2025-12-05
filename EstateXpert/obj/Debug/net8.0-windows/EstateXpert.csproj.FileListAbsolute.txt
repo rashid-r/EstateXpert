@@ -1,0 +1,7 @@
+C:\Users\LOQ\OneDrive\Desktop\Winform_RealEstate_Project\EstateXpert_WinForms_Skeleton\EstateXpert\EstateXpert\obj\Debug\net8.0-windows\EstateXpert.csproj.AssemblyReference.cache
+C:\Users\LOQ\OneDrive\Desktop\Winform_RealEstate_Project\EstateXpert_WinForms_Skeleton\EstateXpert\EstateXpert\obj\Debug\net8.0-windows\EstateXpert.LoginForm.resources
+C:\Users\LOQ\OneDrive\Desktop\Winform_RealEstate_Project\EstateXpert_WinForms_Skeleton\EstateXpert\EstateXpert\obj\Debug\net8.0-windows\EstateXpert.csproj.GenerateResource.cache
+C:\Users\LOQ\OneDrive\Desktop\Winform_RealEstate_Project\EstateXpert_WinForms_Skeleton\EstateXpert\EstateXpert\obj\Debug\net8.0-windows\EstateXpert.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\LOQ\OneDrive\Desktop\Winform_RealEstate_Project\EstateXpert_WinForms_Skeleton\EstateXpert\EstateXpert\obj\Debug\net8.0-windows\EstateXpert.AssemblyInfoInputs.cache
+C:\Users\LOQ\OneDrive\Desktop\Winform_RealEstate_Project\EstateXpert_WinForms_Skeleton\EstateXpert\EstateXpert\obj\Debug\net8.0-windows\EstateXpert.AssemblyInfo.cs
+C:\Users\LOQ\OneDrive\Desktop\Winform_RealEstate_Project\EstateXpert_WinForms_Skeleton\EstateXpert\EstateXpert\obj\Debug\net8.0-windows\EstateXpert.csproj.CoreCompileInputs.cache

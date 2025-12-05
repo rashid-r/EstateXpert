@@ -1,0 +1,673 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\LOQ\\OneDrive\\Desktop\\Winform_RealEstate_Project\\EstateXpert_WinForms_Skeleton\\EstateXpert\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{90EB97C8-003C-4748-85C0-043F7FA9AA22}|EstateXpert\\EstateXpert.Presentation.csproj|c:\\users\\loq\\onedrive\\desktop\\winform_realestate_project\\estatexpert_winforms_skeleton\\estatexpert\\estatexpert\\forms\\mainforms\\propertymanagementmainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{90EB97C8-003C-4748-85C0-043F7FA9AA22}|EstateXpert\\EstateXpert.Presentation.csproj|solutionrelative:estatexpert\\forms\\mainforms\\propertymanagementmainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{90EB97C8-003C-4748-85C0-043F7FA9AA22}|EstateXpert\\EstateXpert.Presentation.csproj|c:\\users\\loq\\onedrive\\desktop\\winform_realestate_project\\estatexpert_winforms_skeleton\\estatexpert\\estatexpert\\forms\\mainforms\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{90EB97C8-003C-4748-85C0-043F7FA9AA22}|EstateXpert\\EstateXpert.Presentation.csproj|solutionrelative:estatexpert\\forms\\mainforms\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{90EB97C8-003C-4748-85C0-043F7FA9AA22}|EstateXpert\\EstateXpert.Presentation.csproj|c:\\users\\loq\\onedrive\\desktop\\winform_realestate_project\\estatexpert_winforms_skeleton\\estatexpert\\estatexpert\\forms\\mainforms\\registrationform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{90EB97C8-003C-4748-85C0-043F7FA9AA22}|EstateXpert\\EstateXpert.Presentation.csproj|solutionrelative:estatexpert\\forms\\mainforms\\registrationform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{90EB97C8-003C-4748-85C0-043F7FA9AA22}|EstateXpert\\EstateXpert.Presentation.csproj|c:\\users\\loq\\onedrive\\desktop\\winform_realestate_project\\estatexpert_winforms_skeleton\\estatexpert\\estatexpert\\utilities\\globalexceptionhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{90EB97C8-003C-4748-85C0-043F7FA9AA22}|EstateXpert\\EstateXpert.Presentation.csproj|solutionrelative:estatexpert\\utilities\\globalexceptionhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{90EB97C8-003C-4748-85C0-043F7FA9AA22}|EstateXpert\\EstateXpert.Presentation.csproj|c:\\users\\loq\\onedrive\\desktop\\winform_realestate_project\\estatexpert_winforms_skeleton\\estatexpert\\estatexpert\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{90EB97C8-003C-4748-85C0-043F7FA9AA22}|EstateXpert\\EstateXpert.Presentation.csproj|solutionrelative:estatexpert\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{90EB97C8-003C-4748-85C0-043F7FA9AA22}|EstateXpert\\EstateXpert.Presentation.csproj|c:\\users\\loq\\onedrive\\desktop\\winform_realestate_project\\estatexpert_winforms_skeleton\\estatexpert\\estatexpert\\utilities\\errordetailsdialog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{90EB97C8-003C-4748-85C0-043F7FA9AA22}|EstateXpert\\EstateXpert.Presentation.csproj|solutionrelative:estatexpert\\utilities\\errordetailsdialog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{90EB97C8-003C-4748-85C0-043F7FA9AA22}|EstateXpert\\EstateXpert.Presentation.csproj|c:\\users\\loq\\onedrive\\desktop\\winform_realestate_project\\estatexpert_winforms_skeleton\\estatexpert\\estatexpert\\forms\\mainforms\\propertymanagementmainform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{90EB97C8-003C-4748-85C0-043F7FA9AA22}|EstateXpert\\EstateXpert.Presentation.csproj|solutionrelative:estatexpert\\forms\\mainforms\\propertymanagementmainform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{90EB97C8-003C-4748-85C0-043F7FA9AA22}|EstateXpert\\EstateXpert.Presentation.csproj|c:\\users\\loq\\onedrive\\desktop\\winform_realestate_project\\estatexpert_winforms_skeleton\\estatexpert\\estatexpert\\forms\\subforms\\vendor\\addpropertywizard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{90EB97C8-003C-4748-85C0-043F7FA9AA22}|EstateXpert\\EstateXpert.Presentation.csproj|solutionrelative:estatexpert\\forms\\subforms\\vendor\\addpropertywizard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{334FC1EB-4B81-4D47-843D-B13F073AAD45}|EstateXpert.Infrastructure\\EstateXpert.Infrastructure.csproj|c:\\users\\loq\\onedrive\\desktop\\winform_realestate_project\\estatexpert_winforms_skeleton\\estatexpert\\estatexpert.infrastructure\\repositories\\propertyrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{334FC1EB-4B81-4D47-843D-B13F073AAD45}|EstateXpert.Infrastructure\\EstateXpert.Infrastructure.csproj|solutionrelative:estatexpert.infrastructure\\repositories\\propertyrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{90EB97C8-003C-4748-85C0-043F7FA9AA22}|EstateXpert\\EstateXpert.Presentation.csproj|c:\\users\\loq\\onedrive\\desktop\\winform_realestate_project\\estatexpert_winforms_skeleton\\estatexpert\\estatexpert\\forms\\mainforms\\vendordashbordmainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{90EB97C8-003C-4748-85C0-043F7FA9AA22}|EstateXpert\\EstateXpert.Presentation.csproj|solutionrelative:estatexpert\\forms\\mainforms\\vendordashbordmainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{90EB97C8-003C-4748-85C0-043F7FA9AA22}|EstateXpert\\EstateXpert.Presentation.csproj|c:\\users\\loq\\onedrive\\desktop\\winform_realestate_project\\estatexpert_winforms_skeleton\\estatexpert\\estatexpert\\forms\\mainforms\\vendordashbordmainform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{90EB97C8-003C-4748-85C0-043F7FA9AA22}|EstateXpert\\EstateXpert.Presentation.csproj|solutionrelative:estatexpert\\forms\\mainforms\\vendordashbordmainform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{90EB97C8-003C-4748-85C0-043F7FA9AA22}|EstateXpert\\EstateXpert.Presentation.csproj|c:\\users\\loq\\onedrive\\desktop\\winform_realestate_project\\estatexpert_winforms_skeleton\\estatexpert\\estatexpert\\forms\\subforms\\propertymanagement\\schedulevisitdialog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{90EB97C8-003C-4748-85C0-043F7FA9AA22}|EstateXpert\\EstateXpert.Presentation.csproj|solutionrelative:estatexpert\\forms\\subforms\\propertymanagement\\schedulevisitdialog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{90EB97C8-003C-4748-85C0-043F7FA9AA22}|EstateXpert\\EstateXpert.Presentation.csproj|C:\\Users\\LOQ\\OneDrive\\Desktop\\Winform_RealEstate_Project\\EstateXpert_WinForms_Skeleton\\EstateXpert\\estatexpert\\forms\\subforms\\propertymanagement\\schedulevisitdialog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{90EB97C8-003C-4748-85C0-043F7FA9AA22}|EstateXpert\\EstateXpert.Presentation.csproj|solutionrelative:estatexpert\\forms\\subforms\\propertymanagement\\schedulevisitdialog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{131726F8-D648-4055-B731-B1BC1F7CA880}|EstateXpert.Application\\EstateXpert.Application.csproj|c:\\users\\loq\\onedrive\\desktop\\winform_realestate_project\\estatexpert_winforms_skeleton\\estatexpert\\estatexpert.application\\services\\visitservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{131726F8-D648-4055-B731-B1BC1F7CA880}|EstateXpert.Application\\EstateXpert.Application.csproj|solutionrelative:estatexpert.application\\services\\visitservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{334FC1EB-4B81-4D47-843D-B13F073AAD45}|EstateXpert.Infrastructure\\EstateXpert.Infrastructure.csproj|c:\\users\\loq\\onedrive\\desktop\\winform_realestate_project\\estatexpert_winforms_skeleton\\estatexpert\\estatexpert.infrastructure\\repositories\\visitrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{334FC1EB-4B81-4D47-843D-B13F073AAD45}|EstateXpert.Infrastructure\\EstateXpert.Infrastructure.csproj|solutionrelative:estatexpert.infrastructure\\repositories\\visitrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C628DF30-FE43-4B23-A0DB-4232BA8370E9}|EstateXpert.Domain\\EstateXpert.Domain.csproj|c:\\users\\loq\\onedrive\\desktop\\winform_realestate_project\\estatexpert_winforms_skeleton\\estatexpert\\estatexpert.domain\\entities\\visit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C628DF30-FE43-4B23-A0DB-4232BA8370E9}|EstateXpert.Domain\\EstateXpert.Domain.csproj|solutionrelative:estatexpert.domain\\entities\\visit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{90EB97C8-003C-4748-85C0-043F7FA9AA22}|EstateXpert\\EstateXpert.Presentation.csproj|c:\\users\\loq\\onedrive\\desktop\\winform_realestate_project\\estatexpert_winforms_skeleton\\estatexpert\\estatexpert\\forms\\mainforms\\agentdashbordmainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{90EB97C8-003C-4748-85C0-043F7FA9AA22}|EstateXpert\\EstateXpert.Presentation.csproj|solutionrelative:estatexpert\\forms\\mainforms\\agentdashbordmainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{131726F8-D648-4055-B731-B1BC1F7CA880}|EstateXpert.Application\\EstateXpert.Application.csproj|c:\\users\\loq\\onedrive\\desktop\\winform_realestate_project\\estatexpert_winforms_skeleton\\estatexpert\\estatexpert.application\\services\\feedbackservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{131726F8-D648-4055-B731-B1BC1F7CA880}|EstateXpert.Application\\EstateXpert.Application.csproj|solutionrelative:estatexpert.application\\services\\feedbackservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{131726F8-D648-4055-B731-B1BC1F7CA880}|EstateXpert.Application\\EstateXpert.Application.csproj|c:\\users\\loq\\onedrive\\desktop\\winform_realestate_project\\estatexpert_winforms_skeleton\\estatexpert\\estatexpert.application\\services\\commissionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{131726F8-D648-4055-B731-B1BC1F7CA880}|EstateXpert.Application\\EstateXpert.Application.csproj|solutionrelative:estatexpert.application\\services\\commissionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{90EB97C8-003C-4748-85C0-043F7FA9AA22}|EstateXpert\\EstateXpert.Presentation.csproj|c:\\users\\loq\\onedrive\\desktop\\winform_realestate_project\\estatexpert_winforms_skeleton\\estatexpert\\estatexpert\\forms\\mainforms\\agentdashbordmainform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{90EB97C8-003C-4748-85C0-043F7FA9AA22}|EstateXpert\\EstateXpert.Presentation.csproj|solutionrelative:estatexpert\\forms\\mainforms\\agentdashbordmainform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{90EB97C8-003C-4748-85C0-043F7FA9AA22}|EstateXpert\\EstateXpert.Presentation.csproj|c:\\users\\loq\\onedrive\\desktop\\winform_realestate_project\\estatexpert_winforms_skeleton\\estatexpert\\estatexpert\\forms\\mainforms\\admindashboardmainform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{90EB97C8-003C-4748-85C0-043F7FA9AA22}|EstateXpert\\EstateXpert.Presentation.csproj|solutionrelative:estatexpert\\forms\\mainforms\\admindashboardmainform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{90EB97C8-003C-4748-85C0-043F7FA9AA22}|EstateXpert\\EstateXpert.Presentation.csproj|c:\\users\\loq\\onedrive\\desktop\\winform_realestate_project\\estatexpert_winforms_skeleton\\estatexpert\\estatexpert\\forms\\mainforms\\admindashboardmainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{90EB97C8-003C-4748-85C0-043F7FA9AA22}|EstateXpert\\EstateXpert.Presentation.csproj|solutionrelative:estatexpert\\forms\\mainforms\\admindashboardmainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{90EB97C8-003C-4748-85C0-043F7FA9AA22}|EstateXpert\\EstateXpert.Presentation.csproj|c:\\users\\loq\\onedrive\\desktop\\winform_realestate_project\\estatexpert_winforms_skeleton\\estatexpert\\estatexpert\\forms\\subforms\\admin\\usermanagementform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{90EB97C8-003C-4748-85C0-043F7FA9AA22}|EstateXpert\\EstateXpert.Presentation.csproj|solutionrelative:estatexpert\\forms\\subforms\\admin\\usermanagementform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{90EB97C8-003C-4748-85C0-043F7FA9AA22}|EstateXpert\\EstateXpert.Presentation.csproj|c:\\users\\loq\\onedrive\\desktop\\winform_realestate_project\\estatexpert_winforms_skeleton\\estatexpert\\estatexpert\\forms\\subforms\\admin\\salesreportdialog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{90EB97C8-003C-4748-85C0-043F7FA9AA22}|EstateXpert\\EstateXpert.Presentation.csproj|solutionrelative:estatexpert\\forms\\subforms\\admin\\salesreportdialog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{90EB97C8-003C-4748-85C0-043F7FA9AA22}|EstateXpert\\EstateXpert.Presentation.csproj|c:\\users\\loq\\onedrive\\desktop\\winform_realestate_project\\estatexpert_winforms_skeleton\\estatexpert\\estatexpert\\forms\\subforms\\admin\\commissionreportdialog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{90EB97C8-003C-4748-85C0-043F7FA9AA22}|EstateXpert\\EstateXpert.Presentation.csproj|solutionrelative:estatexpert\\forms\\subforms\\admin\\commissionreportdialog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{90EB97C8-003C-4748-85C0-043F7FA9AA22}|EstateXpert\\EstateXpert.Presentation.csproj|c:\\users\\loq\\onedrive\\desktop\\winform_realestate_project\\estatexpert_winforms_skeleton\\estatexpert\\estatexpert\\forms\\subforms\\admin\\commissionmanagementform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{90EB97C8-003C-4748-85C0-043F7FA9AA22}|EstateXpert\\EstateXpert.Presentation.csproj|solutionrelative:estatexpert\\forms\\subforms\\admin\\commissionmanagementform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{90EB97C8-003C-4748-85C0-043F7FA9AA22}|EstateXpert\\EstateXpert.Presentation.csproj|c:\\users\\loq\\onedrive\\desktop\\winform_realestate_project\\estatexpert_winforms_skeleton\\estatexpert\\estatexpert\\forms\\subforms\\admin\\commissiondetailsdialog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{90EB97C8-003C-4748-85C0-043F7FA9AA22}|EstateXpert\\EstateXpert.Presentation.csproj|solutionrelative:estatexpert\\forms\\subforms\\admin\\commissiondetailsdialog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{90EB97C8-003C-4748-85C0-043F7FA9AA22}|EstateXpert\\EstateXpert.Presentation.csproj|c:\\users\\loq\\onedrive\\desktop\\winform_realestate_project\\estatexpert_winforms_skeleton\\estatexpert\\estatexpert\\forms\\subforms\\admin\\commissioncalculatordialog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{90EB97C8-003C-4748-85C0-043F7FA9AA22}|EstateXpert\\EstateXpert.Presentation.csproj|solutionrelative:estatexpert\\forms\\subforms\\admin\\commissioncalculatordialog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{90EB97C8-003C-4748-85C0-043F7FA9AA22}|EstateXpert\\EstateXpert.Presentation.csproj|C:\\Users\\LOQ\\OneDrive\\Desktop\\Winform_RealEstate_Project\\EstateXpert_WinForms_Skeleton\\EstateXpert\\estatexpert\\forms\\mainforms\\admindashboardmainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{90EB97C8-003C-4748-85C0-043F7FA9AA22}|EstateXpert\\EstateXpert.Presentation.csproj|solutionrelative:estatexpert\\forms\\mainforms\\admindashboardmainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{334FC1EB-4B81-4D47-843D-B13F073AAD45}|EstateXpert.Infrastructure\\EstateXpert.Infrastructure.csproj|c:\\users\\loq\\onedrive\\desktop\\winform_realestate_project\\estatexpert_winforms_skeleton\\estatexpert\\estatexpert.infrastructure\\repositories\\commissionrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{334FC1EB-4B81-4D47-843D-B13F073AAD45}|EstateXpert.Infrastructure\\EstateXpert.Infrastructure.csproj|solutionrelative:estatexpert.infrastructure\\repositories\\commissionrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C628DF30-FE43-4B23-A0DB-4232BA8370E9}|EstateXpert.Domain\\EstateXpert.Domain.csproj|c:\\users\\loq\\onedrive\\desktop\\winform_realestate_project\\estatexpert_winforms_skeleton\\estatexpert\\estatexpert.domain\\entities\\property.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C628DF30-FE43-4B23-A0DB-4232BA8370E9}|EstateXpert.Domain\\EstateXpert.Domain.csproj|solutionrelative:estatexpert.domain\\entities\\property.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{334FC1EB-4B81-4D47-843D-B13F073AAD45}|EstateXpert.Infrastructure\\EstateXpert.Infrastructure.csproj|c:\\users\\loq\\onedrive\\desktop\\winform_realestate_project\\estatexpert_winforms_skeleton\\estatexpert\\estatexpert.infrastructure\\repositories\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{334FC1EB-4B81-4D47-843D-B13F073AAD45}|EstateXpert.Infrastructure\\EstateXpert.Infrastructure.csproj|solutionrelative:estatexpert.infrastructure\\repositories\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C628DF30-FE43-4B23-A0DB-4232BA8370E9}|EstateXpert.Domain\\EstateXpert.Domain.csproj|c:\\users\\loq\\onedrive\\desktop\\winform_realestate_project\\estatexpert_winforms_skeleton\\estatexpert\\estatexpert.domain\\entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C628DF30-FE43-4B23-A0DB-4232BA8370E9}|EstateXpert.Domain\\EstateXpert.Domain.csproj|solutionrelative:estatexpert.domain\\entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{131726F8-D648-4055-B731-B1BC1F7CA880}|EstateXpert.Application\\EstateXpert.Application.csproj|c:\\users\\loq\\onedrive\\desktop\\winform_realestate_project\\estatexpert_winforms_skeleton\\estatexpert\\estatexpert.application\\services\\dataseeder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{131726F8-D648-4055-B731-B1BC1F7CA880}|EstateXpert.Application\\EstateXpert.Application.csproj|solutionrelative:estatexpert.application\\services\\dataseeder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{131726F8-D648-4055-B731-B1BC1F7CA880}|EstateXpert.Application\\EstateXpert.Application.csproj|c:\\users\\loq\\onedrive\\desktop\\winform_realestate_project\\estatexpert_winforms_skeleton\\estatexpert\\estatexpert.application\\dtos\\registerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{131726F8-D648-4055-B731-B1BC1F7CA880}|EstateXpert.Application\\EstateXpert.Application.csproj|solutionrelative:estatexpert.application\\dtos\\registerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|c:\\users\\loq\\onedrive\\desktop\\winform_realestate_project\\estatexpert_winforms_skeleton\\estatexpert\\estatexpert\\forms\\admindashboardmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:estatexpert\\forms\\admindashboardmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\LOQ\\OneDrive\\Desktop\\Winform_RealEstate_Project\\EstateXpert_WinForms_Skeleton\\EstateXpert\\EstateXpert\\UI\\ModernFormBase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:EstateXpert\\UI\\ModernFormBase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\LOQ\\OneDrive\\Desktop\\Winform_RealEstate_Project\\EstateXpert_WinForms_Skeleton\\EstateXpert\\estatexpert\\ui\\modernformbase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:estatexpert\\ui\\modernformbase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\LOQ\\OneDrive\\Desktop\\Winform_RealEstate_Project\\EstateXpert_WinForms_Skeleton\\EstateXpert\\estatexpert\\forms\\agentdashbordmainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:estatexpert\\forms\\agentdashbordmainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AddPropertyWizard.cs",
+              "DocumentMoniker": "C:\\Users\\LOQ\\OneDrive\\Desktop\\Winform_RealEstate_Project\\EstateXpert_WinForms_Skeleton\\EstateXpert\\EstateXpert\\Forms\\SubForms\\Vendor\\AddPropertyWizard.cs",
+              "RelativeDocumentMoniker": "EstateXpert\\Forms\\SubForms\\Vendor\\AddPropertyWizard.cs",
+              "ToolTip": "C:\\Users\\LOQ\\OneDrive\\Desktop\\Winform_RealEstate_Project\\EstateXpert_WinForms_Skeleton\\EstateXpert\\EstateXpert\\Forms\\SubForms\\Vendor\\AddPropertyWizard.cs",
+              "RelativeToolTip": "EstateXpert\\Forms\\SubForms\\Vendor\\AddPropertyWizard.cs",
+              "ViewState": "AgIAACUDAAAAAAAAAADwvzoDAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T10:12:55.84Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "GlobalExceptionHandler.cs",
+              "DocumentMoniker": "C:\\Users\\LOQ\\OneDrive\\Desktop\\Winform_RealEstate_Project\\EstateXpert_WinForms_Skeleton\\EstateXpert\\EstateXpert\\Utilities\\GlobalExceptionHandler.cs",
+              "RelativeDocumentMoniker": "EstateXpert\\Utilities\\GlobalExceptionHandler.cs",
+              "ToolTip": "C:\\Users\\LOQ\\OneDrive\\Desktop\\Winform_RealEstate_Project\\EstateXpert_WinForms_Skeleton\\EstateXpert\\EstateXpert\\Utilities\\GlobalExceptionHandler.cs",
+              "RelativeToolTip": "EstateXpert\\Utilities\\GlobalExceptionHandler.cs",
+              "ViewState": "AgIAAB4BAAAAAAAAAAAUwOwAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T04:04:47.265Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\LOQ\\OneDrive\\Desktop\\Winform_RealEstate_Project\\EstateXpert_WinForms_Skeleton\\EstateXpert\\EstateXpert\\Program.cs",
+              "RelativeDocumentMoniker": "EstateXpert\\Program.cs",
+              "ToolTip": "C:\\Users\\LOQ\\OneDrive\\Desktop\\Winform_RealEstate_Project\\EstateXpert_WinForms_Skeleton\\EstateXpert\\EstateXpert\\Program.cs",
+              "RelativeToolTip": "EstateXpert\\Program.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABcAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T18:34:03.167Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "RegistrationForm.cs",
+              "DocumentMoniker": "C:\\Users\\LOQ\\OneDrive\\Desktop\\Winform_RealEstate_Project\\EstateXpert_WinForms_Skeleton\\EstateXpert\\EstateXpert\\Forms\\MainForms\\RegistrationForm.cs",
+              "RelativeDocumentMoniker": "EstateXpert\\Forms\\MainForms\\RegistrationForm.cs",
+              "ToolTip": "C:\\Users\\LOQ\\OneDrive\\Desktop\\Winform_RealEstate_Project\\EstateXpert_WinForms_Skeleton\\EstateXpert\\EstateXpert\\Forms\\MainForms\\RegistrationForm.cs",
+              "RelativeToolTip": "EstateXpert\\Forms\\MainForms\\RegistrationForm.cs",
+              "ViewState": "AgIAAGECAAAAAAAAAADwv3YCAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T06:01:53.069Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "LoginForm.cs",
+              "DocumentMoniker": "C:\\Users\\LOQ\\OneDrive\\Desktop\\Winform_RealEstate_Project\\EstateXpert_WinForms_Skeleton\\EstateXpert\\EstateXpert\\Forms\\MainForms\\LoginForm.cs",
+              "RelativeDocumentMoniker": "EstateXpert\\Forms\\MainForms\\LoginForm.cs",
+              "ToolTip": "C:\\Users\\LOQ\\OneDrive\\Desktop\\Winform_RealEstate_Project\\EstateXpert_WinForms_Skeleton\\EstateXpert\\EstateXpert\\Forms\\MainForms\\LoginForm.cs",
+              "RelativeToolTip": "EstateXpert\\Forms\\MainForms\\LoginForm.cs",
+              "ViewState": "AgIAAC8CAAAAAAAAAADwv0kCAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T10:36:29.784Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "PropertyManagementMainForm.cs",
+              "DocumentMoniker": "C:\\Users\\LOQ\\OneDrive\\Desktop\\Winform_RealEstate_Project\\EstateXpert_WinForms_Skeleton\\EstateXpert\\EstateXpert\\Forms\\MainForms\\PropertyManagementMainForm.cs",
+              "RelativeDocumentMoniker": "EstateXpert\\Forms\\MainForms\\PropertyManagementMainForm.cs",
+              "ToolTip": "C:\\Users\\LOQ\\OneDrive\\Desktop\\Winform_RealEstate_Project\\EstateXpert_WinForms_Skeleton\\EstateXpert\\EstateXpert\\Forms\\MainForms\\PropertyManagementMainForm.cs",
+              "RelativeToolTip": "EstateXpert\\Forms\\MainForms\\PropertyManagementMainForm.cs",
+              "ViewState": "AgIAAD0BAAAAAAAAAADgv2YBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T10:36:31.212Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "VendorDashbordMainForm.cs",
+              "DocumentMoniker": "C:\\Users\\LOQ\\OneDrive\\Desktop\\Winform_RealEstate_Project\\EstateXpert_WinForms_Skeleton\\EstateXpert\\EstateXpert\\Forms\\MainForms\\VendorDashbordMainForm.cs",
+              "RelativeDocumentMoniker": "EstateXpert\\Forms\\MainForms\\VendorDashbordMainForm.cs",
+              "ToolTip": "C:\\Users\\LOQ\\OneDrive\\Desktop\\Winform_RealEstate_Project\\EstateXpert_WinForms_Skeleton\\EstateXpert\\EstateXpert\\Forms\\MainForms\\VendorDashbordMainForm.cs",
+              "RelativeToolTip": "EstateXpert\\Forms\\MainForms\\VendorDashbordMainForm.cs",
+              "ViewState": "AgIAAEMCAAAAAAAAAADwv1gCAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T10:13:34.454Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "PropertyRepository.cs",
+              "DocumentMoniker": "C:\\Users\\LOQ\\OneDrive\\Desktop\\Winform_RealEstate_Project\\EstateXpert_WinForms_Skeleton\\EstateXpert\\EstateXpert.Infrastructure\\Repositories\\PropertyRepository.cs",
+              "RelativeDocumentMoniker": "EstateXpert.Infrastructure\\Repositories\\PropertyRepository.cs",
+              "ToolTip": "C:\\Users\\LOQ\\OneDrive\\Desktop\\Winform_RealEstate_Project\\EstateXpert_WinForms_Skeleton\\EstateXpert\\EstateXpert.Infrastructure\\Repositories\\PropertyRepository.cs",
+              "RelativeToolTip": "EstateXpert.Infrastructure\\Repositories\\PropertyRepository.cs",
+              "ViewState": "AgIAAKAAAAAAAAAAAADwv7UAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T11:41:22.474Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ErrorDetailsDialog.cs",
+              "DocumentMoniker": "C:\\Users\\LOQ\\OneDrive\\Desktop\\Winform_RealEstate_Project\\EstateXpert_WinForms_Skeleton\\EstateXpert\\EstateXpert\\Utilities\\ErrorDetailsDialog.cs",
+              "RelativeDocumentMoniker": "EstateXpert\\Utilities\\ErrorDetailsDialog.cs",
+              "ToolTip": "C:\\Users\\LOQ\\OneDrive\\Desktop\\Winform_RealEstate_Project\\EstateXpert_WinForms_Skeleton\\EstateXpert\\EstateXpert\\Utilities\\ErrorDetailsDialog.cs",
+              "RelativeToolTip": "EstateXpert\\Utilities\\ErrorDetailsDialog.cs",
+              "ViewState": "AgIAANsAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T04:04:41.592Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "PropertyManagementMainForm.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\LOQ\\OneDrive\\Desktop\\Winform_RealEstate_Project\\EstateXpert_WinForms_Skeleton\\EstateXpert\\EstateXpert\\Forms\\MainForms\\PropertyManagementMainForm.Designer.cs",
+              "RelativeDocumentMoniker": "EstateXpert\\Forms\\MainForms\\PropertyManagementMainForm.Designer.cs",
+              "ToolTip": "C:\\Users\\LOQ\\OneDrive\\Desktop\\Winform_RealEstate_Project\\EstateXpert_WinForms_Skeleton\\EstateXpert\\EstateXpert\\Forms\\MainForms\\PropertyManagementMainForm.Designer.cs",
+              "RelativeToolTip": "EstateXpert\\Forms\\MainForms\\PropertyManagementMainForm.Designer.cs",
+              "ViewState": "AgIAAHMBAAAAAAAAAADwv4gBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T12:19:38.522Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "VendorDashbordMainForm.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\LOQ\\OneDrive\\Desktop\\Winform_RealEstate_Project\\EstateXpert_WinForms_Skeleton\\EstateXpert\\EstateXpert\\Forms\\MainForms\\VendorDashbordMainForm.Designer.cs",
+              "RelativeDocumentMoniker": "EstateXpert\\Forms\\MainForms\\VendorDashbordMainForm.Designer.cs",
+              "ToolTip": "C:\\Users\\LOQ\\OneDrive\\Desktop\\Winform_RealEstate_Project\\EstateXpert_WinForms_Skeleton\\EstateXpert\\EstateXpert\\Forms\\MainForms\\VendorDashbordMainForm.Designer.cs",
+              "RelativeToolTip": "EstateXpert\\Forms\\MainForms\\VendorDashbordMainForm.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T10:19:29.819Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "CommissionService.cs",
+              "DocumentMoniker": "C:\\Users\\LOQ\\OneDrive\\Desktop\\Winform_RealEstate_Project\\EstateXpert_WinForms_Skeleton\\EstateXpert\\EstateXpert.Application\\Services\\CommissionService.cs",
+              "RelativeDocumentMoniker": "EstateXpert.Application\\Services\\CommissionService.cs",
+              "ToolTip": "C:\\Users\\LOQ\\OneDrive\\Desktop\\Winform_RealEstate_Project\\EstateXpert_WinForms_Skeleton\\EstateXpert\\EstateXpert.Application\\Services\\CommissionService.cs",
+              "RelativeToolTip": "EstateXpert.Application\\Services\\CommissionService.cs",
+              "ViewState": "AgIAADgAAAAAAAAAAAAswAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T03:37:36.182Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ScheduleVisitDialog.cs",
+              "DocumentMoniker": "C:\\Users\\LOQ\\OneDrive\\Desktop\\Winform_RealEstate_Project\\EstateXpert_WinForms_Skeleton\\EstateXpert\\EstateXpert\\Forms\\SubForms\\PropertyManagement\\ScheduleVisitDialog.cs",
+              "RelativeDocumentMoniker": "EstateXpert\\Forms\\SubForms\\PropertyManagement\\ScheduleVisitDialog.cs",
+              "ToolTip": "C:\\Users\\LOQ\\OneDrive\\Desktop\\Winform_RealEstate_Project\\EstateXpert_WinForms_Skeleton\\EstateXpert\\EstateXpert\\Forms\\SubForms\\PropertyManagement\\ScheduleVisitDialog.cs",
+              "RelativeToolTip": "EstateXpert\\Forms\\SubForms\\PropertyManagement\\ScheduleVisitDialog.cs",
+              "ViewState": "AgIAAN8BAAAAAAAAAAAAAH8AAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T18:34:00.797Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "FeedbackService.cs",
+              "DocumentMoniker": "C:\\Users\\LOQ\\OneDrive\\Desktop\\Winform_RealEstate_Project\\EstateXpert_WinForms_Skeleton\\EstateXpert\\EstateXpert.Application\\Services\\FeedbackService.cs",
+              "RelativeDocumentMoniker": "EstateXpert.Application\\Services\\FeedbackService.cs",
+              "ToolTip": "C:\\Users\\LOQ\\OneDrive\\Desktop\\Winform_RealEstate_Project\\EstateXpert_WinForms_Skeleton\\EstateXpert\\EstateXpert.Application\\Services\\FeedbackService.cs",
+              "RelativeToolTip": "EstateXpert.Application\\Services\\FeedbackService.cs",
+              "ViewState": "AgIAACkAAAAAAAAAAAAgwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T03:37:47.147Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "VisitRepository.cs",
+              "DocumentMoniker": "C:\\Users\\LOQ\\OneDrive\\Desktop\\Winform_RealEstate_Project\\EstateXpert_WinForms_Skeleton\\EstateXpert\\EstateXpert.Infrastructure\\Repositories\\VisitRepository.cs",
+              "RelativeDocumentMoniker": "EstateXpert.Infrastructure\\Repositories\\VisitRepository.cs",
+              "ToolTip": "C:\\Users\\LOQ\\OneDrive\\Desktop\\Winform_RealEstate_Project\\EstateXpert_WinForms_Skeleton\\EstateXpert\\EstateXpert.Infrastructure\\Repositories\\VisitRepository.cs",
+              "RelativeToolTip": "EstateXpert.Infrastructure\\Repositories\\VisitRepository.cs",
+              "ViewState": "AgIAAF0AAAAAAAAAAAAwwG0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T03:51:47.457Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "VisitService.cs",
+              "DocumentMoniker": "C:\\Users\\LOQ\\OneDrive\\Desktop\\Winform_RealEstate_Project\\EstateXpert_WinForms_Skeleton\\EstateXpert\\EstateXpert.Application\\Services\\VisitService.cs",
+              "RelativeDocumentMoniker": "EstateXpert.Application\\Services\\VisitService.cs",
+              "ToolTip": "C:\\Users\\LOQ\\OneDrive\\Desktop\\Winform_RealEstate_Project\\EstateXpert_WinForms_Skeleton\\EstateXpert\\EstateXpert.Application\\Services\\VisitService.cs",
+              "RelativeToolTip": "EstateXpert.Application\\Services\\VisitService.cs",
+              "ViewState": "AgIAACwAAAAAAAAAAAAowDsAAABJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T03:52:01.242Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Visit.cs",
+              "DocumentMoniker": "C:\\Users\\LOQ\\OneDrive\\Desktop\\Winform_RealEstate_Project\\EstateXpert_WinForms_Skeleton\\EstateXpert\\EstateXpert.Domain\\Entities\\Visit.cs",
+              "RelativeDocumentMoniker": "EstateXpert.Domain\\Entities\\Visit.cs",
+              "ToolTip": "C:\\Users\\LOQ\\OneDrive\\Desktop\\Winform_RealEstate_Project\\EstateXpert_WinForms_Skeleton\\EstateXpert\\EstateXpert.Domain\\Entities\\Visit.cs",
+              "RelativeToolTip": "EstateXpert.Domain\\Entities\\Visit.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAAABwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T03:51:36.745Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "AgentDashbordMainForm.cs",
+              "DocumentMoniker": "C:\\Users\\LOQ\\OneDrive\\Desktop\\Winform_RealEstate_Project\\EstateXpert_WinForms_Skeleton\\EstateXpert\\EstateXpert\\Forms\\MainForms\\AgentDashbordMainForm.cs",
+              "RelativeDocumentMoniker": "EstateXpert\\Forms\\MainForms\\AgentDashbordMainForm.cs",
+              "ToolTip": "C:\\Users\\LOQ\\OneDrive\\Desktop\\Winform_RealEstate_Project\\EstateXpert_WinForms_Skeleton\\EstateXpert\\EstateXpert\\Forms\\MainForms\\AgentDashbordMainForm.cs",
+              "RelativeToolTip": "EstateXpert\\Forms\\MainForms\\AgentDashbordMainForm.cs",
+              "ViewState": "AgIAAD8FAAAAAAAAAAAwwE0FAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T10:36:28.041Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "AgentDashbordMainForm.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\LOQ\\OneDrive\\Desktop\\Winform_RealEstate_Project\\EstateXpert_WinForms_Skeleton\\EstateXpert\\EstateXpert\\Forms\\MainForms\\AgentDashbordMainForm.Designer.cs",
+              "RelativeDocumentMoniker": "EstateXpert\\Forms\\MainForms\\AgentDashbordMainForm.Designer.cs",
+              "ToolTip": "C:\\Users\\LOQ\\OneDrive\\Desktop\\Winform_RealEstate_Project\\EstateXpert_WinForms_Skeleton\\EstateXpert\\EstateXpert\\Forms\\MainForms\\AgentDashbordMainForm.Designer.cs",
+              "RelativeToolTip": "EstateXpert\\Forms\\MainForms\\AgentDashbordMainForm.Designer.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAYwEoAAABQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T15:30:25.792Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "UserManagementForm.cs",
+              "DocumentMoniker": "C:\\Users\\LOQ\\OneDrive\\Desktop\\Winform_RealEstate_Project\\EstateXpert_WinForms_Skeleton\\EstateXpert\\EstateXpert\\Forms\\SubForms\\Admin\\UserManagementForm.cs",
+              "RelativeDocumentMoniker": "EstateXpert\\Forms\\SubForms\\Admin\\UserManagementForm.cs",
+              "ToolTip": "C:\\Users\\LOQ\\OneDrive\\Desktop\\Winform_RealEstate_Project\\EstateXpert_WinForms_Skeleton\\EstateXpert\\EstateXpert\\Forms\\SubForms\\Admin\\UserManagementForm.cs",
+              "RelativeToolTip": "EstateXpert\\Forms\\SubForms\\Admin\\UserManagementForm.cs",
+              "ViewState": "AgIAAA8BAAAAAAAAAAAwwCEBAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T11:59:21.268Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "SalesReportDialog.cs",
+              "DocumentMoniker": "C:\\Users\\LOQ\\OneDrive\\Desktop\\Winform_RealEstate_Project\\EstateXpert_WinForms_Skeleton\\EstateXpert\\EstateXpert\\Forms\\SubForms\\Admin\\SalesReportDialog.cs",
+              "RelativeDocumentMoniker": "EstateXpert\\Forms\\SubForms\\Admin\\SalesReportDialog.cs",
+              "ToolTip": "C:\\Users\\LOQ\\OneDrive\\Desktop\\Winform_RealEstate_Project\\EstateXpert_WinForms_Skeleton\\EstateXpert\\EstateXpert\\Forms\\SubForms\\Admin\\SalesReportDialog.cs",
+              "RelativeToolTip": "EstateXpert\\Forms\\SubForms\\Admin\\SalesReportDialog.cs",
+              "ViewState": "AgIAAE0AAAAAAAAAAADwv18AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T11:59:06.453Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "CommissionReportDialog.cs",
+              "DocumentMoniker": "C:\\Users\\LOQ\\OneDrive\\Desktop\\Winform_RealEstate_Project\\EstateXpert_WinForms_Skeleton\\EstateXpert\\EstateXpert\\Forms\\SubForms\\Admin\\CommissionReportDialog.cs",
+              "RelativeDocumentMoniker": "EstateXpert\\Forms\\SubForms\\Admin\\CommissionReportDialog.cs",
+              "ToolTip": "C:\\Users\\LOQ\\OneDrive\\Desktop\\Winform_RealEstate_Project\\EstateXpert_WinForms_Skeleton\\EstateXpert\\EstateXpert\\Forms\\SubForms\\Admin\\CommissionReportDialog.cs",
+              "RelativeToolTip": "EstateXpert\\Forms\\SubForms\\Admin\\CommissionReportDialog.cs",
+              "ViewState": "AgIAAEsAAAAAAAAAAADwv10AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T11:58:49.55Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "AdminDashboardMainForm.cs",
+              "DocumentMoniker": "C:\\Users\\LOQ\\OneDrive\\Desktop\\Winform_RealEstate_Project\\EstateXpert_WinForms_Skeleton\\EstateXpert\\EstateXpert\\Forms\\MainForms\\AdminDashboardMainForm.cs",
+              "RelativeDocumentMoniker": "EstateXpert\\Forms\\MainForms\\AdminDashboardMainForm.cs",
+              "ToolTip": "C:\\Users\\LOQ\\OneDrive\\Desktop\\Winform_RealEstate_Project\\EstateXpert_WinForms_Skeleton\\EstateXpert\\EstateXpert\\Forms\\MainForms\\AdminDashboardMainForm.cs",
+              "RelativeToolTip": "EstateXpert\\Forms\\MainForms\\AdminDashboardMainForm.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAAwGoCAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T10:36:24.467Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "AdminDashboardMainForm.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\LOQ\\OneDrive\\Desktop\\Winform_RealEstate_Project\\EstateXpert_WinForms_Skeleton\\EstateXpert\\EstateXpert\\Forms\\MainForms\\AdminDashboardMainForm.Designer.cs",
+              "RelativeDocumentMoniker": "EstateXpert\\Forms\\MainForms\\AdminDashboardMainForm.Designer.cs",
+              "ToolTip": "C:\\Users\\LOQ\\OneDrive\\Desktop\\Winform_RealEstate_Project\\EstateXpert_WinForms_Skeleton\\EstateXpert\\EstateXpert\\Forms\\MainForms\\AdminDashboardMainForm.Designer.cs",
+              "RelativeToolTip": "EstateXpert\\Forms\\MainForms\\AdminDashboardMainForm.Designer.cs",
+              "ViewState": "AgIAAIoAAAAAAAAAAAAgwFEAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T11:52:19.761Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "CommissionManagementForm.cs",
+              "DocumentMoniker": "C:\\Users\\LOQ\\OneDrive\\Desktop\\Winform_RealEstate_Project\\EstateXpert_WinForms_Skeleton\\EstateXpert\\EstateXpert\\Forms\\SubForms\\Admin\\CommissionManagementForm.cs",
+              "RelativeDocumentMoniker": "EstateXpert\\Forms\\SubForms\\Admin\\CommissionManagementForm.cs",
+              "ToolTip": "C:\\Users\\LOQ\\OneDrive\\Desktop\\Winform_RealEstate_Project\\EstateXpert_WinForms_Skeleton\\EstateXpert\\EstateXpert\\Forms\\SubForms\\Admin\\CommissionManagementForm.cs",
+              "RelativeToolTip": "EstateXpert\\Forms\\SubForms\\Admin\\CommissionManagementForm.cs",
+              "ViewState": "AgIAACcBAAAAAAAAAAAwwDoBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T11:58:36.252Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "CommissionDetailsDialog.cs",
+              "DocumentMoniker": "C:\\Users\\LOQ\\OneDrive\\Desktop\\Winform_RealEstate_Project\\EstateXpert_WinForms_Skeleton\\EstateXpert\\EstateXpert\\Forms\\SubForms\\Admin\\CommissionDetailsDialog.cs",
+              "RelativeDocumentMoniker": "EstateXpert\\Forms\\SubForms\\Admin\\CommissionDetailsDialog.cs",
+              "ToolTip": "C:\\Users\\LOQ\\OneDrive\\Desktop\\Winform_RealEstate_Project\\EstateXpert_WinForms_Skeleton\\EstateXpert\\EstateXpert\\Forms\\SubForms\\Admin\\CommissionDetailsDialog.cs",
+              "RelativeToolTip": "EstateXpert\\Forms\\SubForms\\Admin\\CommissionDetailsDialog.cs",
+              "ViewState": "AgIAAHgAAAAAAAAAAAAwwIsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T11:58:18.514Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "CommissionCalculatorDialog.cs",
+              "DocumentMoniker": "C:\\Users\\LOQ\\OneDrive\\Desktop\\Winform_RealEstate_Project\\EstateXpert_WinForms_Skeleton\\EstateXpert\\EstateXpert\\Forms\\SubForms\\Admin\\CommissionCalculatorDialog.cs",
+              "RelativeDocumentMoniker": "EstateXpert\\Forms\\SubForms\\Admin\\CommissionCalculatorDialog.cs",
+              "ToolTip": "C:\\Users\\LOQ\\OneDrive\\Desktop\\Winform_RealEstate_Project\\EstateXpert_WinForms_Skeleton\\EstateXpert\\EstateXpert\\Forms\\SubForms\\Admin\\CommissionCalculatorDialog.cs",
+              "RelativeToolTip": "EstateXpert\\Forms\\SubForms\\Admin\\CommissionCalculatorDialog.cs",
+              "ViewState": "AgIAAJ8AAAAAAAAAAAAwwLEAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T11:58:00.841Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "UserRepository.cs",
+              "DocumentMoniker": "C:\\Users\\LOQ\\OneDrive\\Desktop\\Winform_RealEstate_Project\\EstateXpert_WinForms_Skeleton\\EstateXpert\\EstateXpert.Infrastructure\\Repositories\\UserRepository.cs",
+              "RelativeDocumentMoniker": "EstateXpert.Infrastructure\\Repositories\\UserRepository.cs",
+              "ToolTip": "C:\\Users\\LOQ\\OneDrive\\Desktop\\Winform_RealEstate_Project\\EstateXpert_WinForms_Skeleton\\EstateXpert\\EstateXpert.Infrastructure\\Repositories\\UserRepository.cs",
+              "RelativeToolTip": "EstateXpert.Infrastructure\\Repositories\\UserRepository.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAADgvyYAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T09:49:25.042Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "ModernFormBase.cs",
+              "DocumentMoniker": "C:\\Users\\LOQ\\OneDrive\\Desktop\\Winform_RealEstate_Project\\EstateXpert_WinForms_Skeleton\\EstateXpert\\EstateXpert\\UI\\ModernFormBase.cs",
+              "RelativeDocumentMoniker": "EstateXpert\\UI\\ModernFormBase.cs",
+              "ToolTip": "C:\\Users\\LOQ\\OneDrive\\Desktop\\Winform_RealEstate_Project\\EstateXpert_WinForms_Skeleton\\EstateXpert\\EstateXpert\\UI\\ModernFormBase.cs",
+              "RelativeToolTip": "EstateXpert\\UI\\ModernFormBase.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T06:29:44.806Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "CommissionRepository.cs",
+              "DocumentMoniker": "C:\\Users\\LOQ\\OneDrive\\Desktop\\Winform_RealEstate_Project\\EstateXpert_WinForms_Skeleton\\EstateXpert\\EstateXpert.Infrastructure\\Repositories\\CommissionRepository.cs",
+              "RelativeDocumentMoniker": "EstateXpert.Infrastructure\\Repositories\\CommissionRepository.cs",
+              "ToolTip": "C:\\Users\\LOQ\\OneDrive\\Desktop\\Winform_RealEstate_Project\\EstateXpert_WinForms_Skeleton\\EstateXpert\\EstateXpert.Infrastructure\\Repositories\\CommissionRepository.cs",
+              "RelativeToolTip": "EstateXpert.Infrastructure\\Repositories\\CommissionRepository.cs",
+              "ViewState": "AgIAADoAAAAAAAAAAAAkwEUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-28T18:52:45.262Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "Microsoft.Common.CurrentVersion.targets",
+              "DocumentMoniker": "C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\..\\..\\..\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets",
+              "ToolTip": "C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\..\\..\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets",
+              "ViewState": "AgIAANoTAAAAAAAAAAASwOQTAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003801|",
+              "WhenOpened": "2025-12-01T07:37:49.477Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "RegisterDto.cs",
+              "DocumentMoniker": "C:\\Users\\LOQ\\OneDrive\\Desktop\\Winform_RealEstate_Project\\EstateXpert_WinForms_Skeleton\\EstateXpert\\EstateXpert.Application\\DTOs\\RegisterDto.cs",
+              "RelativeDocumentMoniker": "EstateXpert.Application\\DTOs\\RegisterDto.cs",
+              "ToolTip": "C:\\Users\\LOQ\\OneDrive\\Desktop\\Winform_RealEstate_Project\\EstateXpert_WinForms_Skeleton\\EstateXpert\\EstateXpert.Application\\DTOs\\RegisterDto.cs",
+              "RelativeToolTip": "EstateXpert.Application\\DTOs\\RegisterDto.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAzwA8AAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T09:47:34.514Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "DataSeeder.cs",
+              "DocumentMoniker": "C:\\Users\\LOQ\\OneDrive\\Desktop\\Winform_RealEstate_Project\\EstateXpert_WinForms_Skeleton\\EstateXpert\\EstateXpert.Application\\Services\\DataSeeder.cs",
+              "RelativeDocumentMoniker": "EstateXpert.Application\\Services\\DataSeeder.cs",
+              "ToolTip": "C:\\Users\\LOQ\\OneDrive\\Desktop\\Winform_RealEstate_Project\\EstateXpert_WinForms_Skeleton\\EstateXpert\\EstateXpert.Application\\Services\\DataSeeder.cs",
+              "RelativeToolTip": "EstateXpert.Application\\Services\\DataSeeder.cs",
+              "ViewState": "AgIAAI4AAAAAAAAAAAAwwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T09:48:07.829Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\LOQ\\OneDrive\\Desktop\\Winform_RealEstate_Project\\EstateXpert_WinForms_Skeleton\\EstateXpert\\EstateXpert.Domain\\Entities\\User.cs",
+              "RelativeDocumentMoniker": "EstateXpert.Domain\\Entities\\User.cs",
+              "ToolTip": "C:\\Users\\LOQ\\OneDrive\\Desktop\\Winform_RealEstate_Project\\EstateXpert_WinForms_Skeleton\\EstateXpert\\EstateXpert.Domain\\Entities\\User.cs",
+              "RelativeToolTip": "EstateXpert.Domain\\Entities\\User.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAuwA8AAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T09:49:43.853Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Property.cs",
+              "DocumentMoniker": "C:\\Users\\LOQ\\OneDrive\\Desktop\\Winform_RealEstate_Project\\EstateXpert_WinForms_Skeleton\\EstateXpert\\EstateXpert.Domain\\Entities\\Property.cs",
+              "RelativeDocumentMoniker": "EstateXpert.Domain\\Entities\\Property.cs",
+              "ToolTip": "C:\\Users\\LOQ\\OneDrive\\Desktop\\Winform_RealEstate_Project\\EstateXpert_WinForms_Skeleton\\EstateXpert\\EstateXpert.Domain\\Entities\\Property.cs",
+              "RelativeToolTip": "EstateXpert.Domain\\Entities\\Property.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAA6wAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T12:12:16.953Z"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ScheduleVisitDialog.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\LOQ\\OneDrive\\Desktop\\Winform_RealEstate_Project\\EstateXpert_WinForms_Skeleton\\EstateXpert\\EstateXpert\\Forms\\SubForms\\PropertyManagement\\ScheduleVisitDialog.cs",
+              "RelativeDocumentMoniker": "EstateXpert\\Forms\\SubForms\\PropertyManagement\\ScheduleVisitDialog.cs",
+              "ToolTip": "C:\\Users\\LOQ\\OneDrive\\Desktop\\Winform_RealEstate_Project\\EstateXpert_WinForms_Skeleton\\EstateXpert\\EstateXpert\\Forms\\SubForms\\PropertyManagement\\ScheduleVisitDialog.cs [Design]",
+              "RelativeToolTip": "EstateXpert\\Forms\\SubForms\\PropertyManagement\\ScheduleVisitDialog.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T03:39:42.214Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "AdminDashboardMainForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\LOQ\\OneDrive\\Desktop\\Winform_RealEstate_Project\\EstateXpert_WinForms_Skeleton\\EstateXpert\\EstateXpert\\Forms\\MainForms\\AdminDashboardMainForm.cs",
+              "RelativeDocumentMoniker": "EstateXpert\\Forms\\MainForms\\AdminDashboardMainForm.cs",
+              "ToolTip": "C:\\Users\\LOQ\\OneDrive\\Desktop\\Winform_RealEstate_Project\\EstateXpert_WinForms_Skeleton\\EstateXpert\\EstateXpert\\Forms\\MainForms\\AdminDashboardMainForm.cs [Design]",
+              "RelativeToolTip": "EstateXpert\\Forms\\MainForms\\AdminDashboardMainForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T11:52:03.816Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "AgentDashbordMainForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\LOQ\\OneDrive\\Desktop\\Winform_RealEstate_Project\\EstateXpert_WinForms_Skeleton\\EstateXpert\\EstateXpert\\Forms\\AgentDashbordMainForm.cs",
+              "RelativeDocumentMoniker": "EstateXpert\\Forms\\AgentDashbordMainForm.cs",
+              "ToolTip": "C:\\Users\\LOQ\\OneDrive\\Desktop\\Winform_RealEstate_Project\\EstateXpert_WinForms_Skeleton\\EstateXpert\\EstateXpert\\Forms\\AgentDashbordMainForm.cs [Design]",
+              "RelativeToolTip": "EstateXpert\\Forms\\AgentDashbordMainForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T13:59:55.566Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "AdminDashboardMain.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\LOQ\\OneDrive\\Desktop\\Winform_RealEstate_Project\\EstateXpert_WinForms_Skeleton\\EstateXpert\\EstateXpert\\Forms\\AdminDashboardMain.cs",
+              "RelativeDocumentMoniker": "EstateXpert\\Forms\\AdminDashboardMain.cs",
+              "ToolTip": "C:\\Users\\LOQ\\OneDrive\\Desktop\\Winform_RealEstate_Project\\EstateXpert_WinForms_Skeleton\\EstateXpert\\EstateXpert\\Forms\\AdminDashboardMain.cs [Design]",
+              "RelativeToolTip": "EstateXpert\\Forms\\AdminDashboardMain.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T07:55:56.523Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "ModernFormBase.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\LOQ\\OneDrive\\Desktop\\Winform_RealEstate_Project\\EstateXpert_WinForms_Skeleton\\EstateXpert\\EstateXpert\\UI\\ModernFormBase.cs",
+              "RelativeDocumentMoniker": "EstateXpert\\UI\\ModernFormBase.cs",
+              "ToolTip": "C:\\Users\\LOQ\\OneDrive\\Desktop\\Winform_RealEstate_Project\\EstateXpert_WinForms_Skeleton\\EstateXpert\\EstateXpert\\UI\\ModernFormBase.cs [Design]",
+              "RelativeToolTip": "EstateXpert\\UI\\ModernFormBase.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T06:19:59.269Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

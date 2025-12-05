@@ -1,0 +1,1087 @@
+﻿using Bunifu.UI.WinForms;
+
+using Bunifu.UI.WinForms.BunifuButton;
+
+using EstateXpert.Application.DTOs;
+
+using EstateXpert.Application.Interface.IServices;
+
+using FontAwesome.Sharp;
+
+using Microsoft.Extensions.DependencyInjection;
+
+using System;
+
+using System.Drawing;
+
+using System.Drawing.Drawing2D;
+
+using System.Threading.Tasks;
+
+using System.Windows.Forms;
+
+
+
+namespace EstateXpert.Presentation.Forms
+
+{
+
+    public partial class LoginForm : Form
+
+    {
+
+        // Services
+
+        private readonly IUserService _userService;
+
+        private readonly IServiceProvider _serviceProvider;
+
+
+
+        // Controls
+
+        private BunifuLabel lblWelcomeTitle = null!;
+
+        private Label lblWelcomeSubtitle = null!;
+
+        private BunifuButton btnGoToSignUp = null!; // Replaces the Panel link for better UX
+
+
+
+        private BunifuLabel lblSignInTitle = null!;
+
+        private BunifuTextBox txtEmail = null!;
+
+        private BunifuDropdown ddRole = null!;
+
+        private BunifuTextBox txtPassword = null!;
+
+        private IconPictureBox btnPasswordToggle = null!;
+
+        private BunifuButton btnSignIn = null!;
+
+        private BunifuCheckBox chkRemember = null!;
+
+        private Label lblForgot = null!;
+
+        // Window controls
+        private IconPictureBox btnMinimize = null!;
+        private IconPictureBox btnClose = null!;
+
+
+
+        // Colors based on the BoardMe Design
+
+        private readonly Color brandBlue = Color.FromArgb(67, 97, 238); // Bright Royal Blue
+
+        private readonly Color textDark = Color.FromArgb(30, 41, 59);
+
+        private readonly Color textLight = Color.White;
+
+        private readonly Color inputBorder = Color.FromArgb(226, 232, 240);
+
+
+
+        public LoginForm(IUserService userService, IServiceProvider serviceProvider)
+
+        {
+
+            _userService = userService;
+
+            _serviceProvider = serviceProvider;
+
+            InitializeComponent();
+
+            // Essential for smooth drawing of the diagonal line
+
+            this.DoubleBuffered = true;
+
+            this.ResizeRedraw = true;
+
+            this.Load += (s, e) => FadeIn();
+
+        }
+
+
+
+        private void InitializeComponent()
+
+        {
+
+            this.SuspendLayout();
+
+
+
+            // Form Settings
+
+            this.Text = "EstateXpert - Sign In";
+
+            this.WindowState = FormWindowState.Maximized;
+
+            this.FormBorderStyle = FormBorderStyle.None;
+
+            this.BackColor = Color.White;
+
+            this.StartPosition = FormStartPosition.CenterScreen;
+
+
+
+            // === WINDOW CONTROLS (Minimize & Close) ===
+            btnMinimize = new IconPictureBox
+            {
+                IconChar = IconChar.WindowMinimize,
+                IconColor = Color.Gray,
+                IconSize = 20,
+                Size = new Size(40, 40),
+                Location = new Point(this.Width - 80, 10),
+                Cursor = Cursors.Hand,
+                BackColor = Color.Transparent,
+                Anchor = AnchorStyles.Top | AnchorStyles.Right
+            };
+            btnMinimize.Click += (s, e) => this.WindowState = FormWindowState.Minimized;
+            btnMinimize.MouseEnter += (s, e) => btnMinimize.IconColor = brandBlue;
+            btnMinimize.MouseLeave += (s, e) => btnMinimize.IconColor = Color.Gray;
+
+            btnClose = new IconPictureBox
+            {
+                IconChar = IconChar.Xmark,
+                IconColor = Color.Gray,
+                IconSize = 20,
+                Size = new Size(40, 40),
+                Location = new Point(this.Width - 40, 10),
+                Cursor = Cursors.Hand,
+                BackColor = Color.Transparent,
+                Anchor = AnchorStyles.Top | AnchorStyles.Right
+            };
+            btnClose.Click += (s, e) => System.Windows.Forms.Application.Exit();
+            btnClose.MouseEnter += (s, e) => btnClose.IconColor = Color.Red;
+            btnClose.MouseLeave += (s, e) => btnClose.IconColor = Color.Gray;
+
+
+
+            // === RIGHT SIDE (WHITE) - INPUTS ===
+
+
+
+            lblSignInTitle = new BunifuLabel
+
+            {
+
+                Text = "Sign In",
+
+                Font = new Font("Segoe UI", 28F, FontStyle.Bold),
+
+                ForeColor = textDark,
+
+                AutoSize = true
+
+            };
+
+
+
+            txtEmail = CreateModernTextBox("Enter your email address", false);
+
+
+
+            // Role Dropdown
+
+            ddRole = new BunifuDropdown
+
+            {
+
+                Size = new Size(350, 40),
+
+                BorderRadius = 10,
+
+                ForeColor = textDark,
+
+                Font = new Font("Segoe UI", 10F),
+
+                BackColor = Color.White
+
+            };
+
+            ddRole.Items.AddRange(new[] { "User", "Agent", "Vendor", "Admin" });
+
+            ddRole.SelectedIndex = 0; // Default to "User"
+
+
+
+            txtPassword = CreateModernTextBox("Enter a strong password", true);
+
+
+
+            // Add password toggle eye icon
+
+            btnPasswordToggle = new IconPictureBox
+
+            {
+
+                IconChar = IconChar.Eye,
+
+                IconColor = Color.Gray,
+
+                IconSize = 18,
+
+                Size = new Size(30, 30),
+
+                Cursor = Cursors.Hand,
+
+                BackColor = Color.Transparent
+
+            };
+
+
+
+            // Use a field to track password visibility state
+
+            bool isPasswordVisible = false;
+            btnPasswordToggle.Click += (s, e) =>
+            {
+                isPasswordVisible = !isPasswordVisible;
+                txtPassword.PasswordChar = isPasswordVisible ? '\0' : '.'; // use dot mask
+                btnPasswordToggle.IconChar = isPasswordVisible ? IconChar.EyeSlash : IconChar.Eye;
+                txtPassword.Focus();
+            };
+
+
+
+            btnPasswordToggle.MouseEnter += (s, e) => btnPasswordToggle.IconColor = brandBlue;
+
+            btnPasswordToggle.MouseLeave += (s, e) => btnPasswordToggle.IconColor = Color.Gray;
+
+
+
+            chkRemember = new BunifuCheckBox
+
+            {
+
+                Size = new Size(20, 20),
+
+                Checked = false
+
+            };
+
+
+
+            Label lblRemember = new Label
+
+            {
+
+                Text = "Remember me",
+
+                Font = new Font("Segoe UI", 9F),
+
+                ForeColor = Color.Gray,
+
+                AutoSize = true,
+
+                BackColor = Color.Transparent
+
+            };
+
+
+
+            lblForgot = new Label
+
+            {
+
+                Text = "Forgot Password?",
+
+                Font = new Font("Segoe UI", 9F, FontStyle.Bold),
+
+                ForeColor = brandBlue,
+
+                AutoSize = true,
+
+                Cursor = Cursors.Hand,
+
+                BackColor = Color.Transparent
+
+            };
+
+            lblForgot.Click += (s, e) => MessageBox.Show("Reset link sent!");
+
+
+
+            btnSignIn = new BunifuButton
+
+            {
+
+                Text = "  LOG IN",
+
+                Font = new Font("Segoe UI", 10F, FontStyle.Bold),
+
+                BackColor1 = brandBlue,
+
+                ForeColor = Color.White,
+
+                Size = new Size(140, 40),
+
+                Cursor = Cursors.Hand,
+
+                TextAlign = ContentAlignment.MiddleCenter
+
+            };
+
+            // Add icon using IconPictureBox overlay
+
+            var signInIcon = new IconPictureBox
+
+            {
+
+                IconChar = IconChar.SignInAlt,
+
+                IconColor = Color.White,
+
+                IconSize = 16,
+
+                Size = new Size(20, 20),
+
+                Location = new Point(15, (btnSignIn.Height - 20) / 2),
+
+                BackColor = Color.Transparent,
+
+                Enabled = false // Don't intercept clicks
+
+            };
+
+            btnSignIn.Controls.Add(signInIcon);
+
+            signInIcon.BringToFront();
+
+            // Simple paint for rounded corners
+
+            bool isSignInHovered = false;
+
+            btnSignIn.Paint += (s, e) =>
+
+            {
+
+                var g = e.Graphics;
+
+                g.SmoothingMode = SmoothingMode.AntiAlias;
+
+                var rect = new Rectangle(0, 0, btnSignIn.Width, btnSignIn.Height);
+
+                using (var path = new GraphicsPath())
+
+                {
+
+                    int radius = btnSignIn.Height / 2; // Fully rounded (pill shape)
+
+                    path.AddArc(0, 0, radius, radius, 180, 90);
+
+                    path.AddArc(rect.Width - radius, 0, radius, radius, 270, 90);
+
+                    path.AddArc(rect.Width - radius, rect.Height - radius, radius, radius, 0, 90);
+
+                    path.AddArc(0, rect.Height - radius, radius, radius, 90, 90);
+
+                    path.CloseAllFigures();
+
+                    // Solid background color
+
+                    Color buttonColor = isSignInHovered ? Color.FromArgb(52, 75, 220) : brandBlue;
+
+                    using (var brush = new SolidBrush(buttonColor))
+
+                    {
+
+                        g.FillPath(brush, path);
+
+                    }
+
+                }
+
+            };
+
+            // Simple hover effects
+
+            btnSignIn.MouseEnter += (s, e) =>
+
+            {
+
+                isSignInHovered = true;
+
+                btnSignIn.BackColor1 = Color.FromArgb(52, 75, 220);
+
+                btnSignIn.Invalidate();
+
+            };
+
+            btnSignIn.MouseLeave += (s, e) =>
+
+            {
+
+                isSignInHovered = false;
+
+                btnSignIn.BackColor1 = brandBlue;
+
+                btnSignIn.Invalidate();
+
+            };
+
+            btnSignIn.Click += BtnLogin_Click;
+
+
+
+            // === LEFT SIDE (BLUE) - WELCOME ===
+
+
+
+            lblWelcomeTitle = new BunifuLabel
+
+            {
+
+                Text = "Welcome Back!",
+
+                Font = new Font("Segoe UI", 32F, FontStyle.Bold),
+
+                ForeColor = Color.White,
+
+                AutoSize = true,
+
+                BackColor = Color.Transparent
+
+            };
+
+
+
+            lblWelcomeSubtitle = new Label
+
+            {
+
+                Text = "To keep connected with us please\nlogin with your personal info",
+
+                Font = new Font("Segoe UI", 11F),
+
+                ForeColor = Color.FromArgb(220, 220, 255),
+
+                AutoSize = true,
+
+                TextAlign = ContentAlignment.MiddleCenter,
+
+                BackColor = Color.Transparent
+
+            };
+
+
+
+            btnGoToSignUp = new BunifuButton
+
+            {
+
+                Text = "  SIGN UP",
+
+                Font = new Font("Segoe UI", 10F, FontStyle.Bold),
+
+                BackColor1 = Color.Transparent,
+
+                ForeColor = Color.White,
+
+                Size = new Size(140, 40),
+
+                Cursor = Cursors.Hand,
+
+                TextAlign = ContentAlignment.MiddleCenter
+
+            };
+
+            // Add icon using IconPictureBox overlay
+
+            var signUpIcon = new IconPictureBox
+
+            {
+
+                IconChar = IconChar.UserPlus,
+
+                IconColor = Color.White,
+
+                IconSize = 16,
+
+                Size = new Size(20, 20),
+
+                Location = new Point(15, (btnGoToSignUp.Height - 20) / 2),
+
+                BackColor = Color.Transparent,
+
+                Enabled = false // Don't intercept clicks
+
+            };
+
+            btnGoToSignUp.Controls.Add(signUpIcon);
+
+            signUpIcon.BringToFront();
+
+            // Simple paint for rounded button without border
+
+            bool isSignUpHovered = false;
+
+            btnGoToSignUp.Paint += (s, e) =>
+
+            {
+
+                var g = e.Graphics;
+
+                g.SmoothingMode = SmoothingMode.AntiAlias;
+
+                var rect = new Rectangle(0, 0, btnGoToSignUp.Width, btnGoToSignUp.Height);
+
+                using (var path = new GraphicsPath())
+
+                {
+
+                    int radius = btnGoToSignUp.Height / 2; // Fully rounded (pill shape)
+
+                    path.AddArc(0, 0, radius, radius, 180, 90);
+
+                    path.AddArc(rect.Width - radius, 0, radius, radius, 270, 90);
+
+                    path.AddArc(rect.Width - radius, rect.Height - radius, radius, radius, 0, 90);
+
+                    path.AddArc(0, rect.Height - radius, radius, radius, 90, 90);
+
+                    path.CloseAllFigures();
+
+                    // Fill with semi-transparent white on hover
+
+                    if (isSignUpHovered)
+
+                    {
+
+                        using (var brush = new SolidBrush(Color.FromArgb(40, 255, 255, 255)))
+
+                        {
+
+                            g.FillPath(brush, path);
+
+                        }
+
+                    }
+
+                }
+
+            };
+
+            // Simple hover effects
+
+            btnGoToSignUp.MouseEnter += (s, e) =>
+
+            {
+
+                isSignUpHovered = true;
+
+                btnGoToSignUp.Invalidate();
+
+            };
+
+            btnGoToSignUp.MouseLeave += (s, e) =>
+
+            {
+
+                isSignUpHovered = false;
+
+                btnGoToSignUp.Invalidate();
+
+            };
+
+            btnGoToSignUp.Click += (s, e) =>
+
+            {
+
+                this.Hide();
+
+                var registrationForm = _serviceProvider.GetRequiredService<RegistrationForm>();
+
+                registrationForm.Show();
+
+            };
+
+
+
+            // Add Controls
+
+            this.Controls.AddRange(new Control[] {
+                btnMinimize, btnClose, // Window controls
+                lblSignInTitle, txtEmail, ddRole, txtPassword, btnPasswordToggle,
+
+                chkRemember, lblRemember, lblForgot, btnSignIn,
+
+                lblWelcomeTitle, lblWelcomeSubtitle, btnGoToSignUp
+
+            });
+
+
+
+            // Layout Logic (Responsive)
+
+            this.Resize += (s, e) => {
+
+                // Update window controls position
+                btnMinimize.Location = new Point(this.Width - 80, 10);
+                btnClose.Location = new Point(this.Width - 40, 10);
+
+                // Define the split point (approx 40% width)
+
+                int midX = (int)(this.Width * 0.4);
+
+                int rightCenter = midX + (this.Width - midX) / 2;
+
+                int leftCenter = midX / 2;
+
+
+
+                // Position Right Side (Form) - Left aligned
+
+                int formStartY = Math.Max(100, this.Height / 2 - 200);
+
+                lblSignInTitle.Location = new Point(rightCenter - 175, formStartY);
+
+
+
+                txtEmail.Size = new Size(350, 40);
+
+                txtEmail.Location = new Point(rightCenter - 175, lblSignInTitle.Bottom + 40);
+
+                txtEmail.TextAlign = HorizontalAlignment.Left;
+
+
+
+                ddRole.Size = new Size(350, 40);
+
+                ddRole.Location = new Point(rightCenter - 175, txtEmail.Bottom + 15);
+
+
+
+                txtPassword.Size = new Size(350, 40);
+
+                txtPassword.Location = new Point(rightCenter - 175, ddRole.Bottom + 15);
+
+                txtPassword.TextAlign = HorizontalAlignment.Left;
+
+
+
+                // Position password toggle icon
+
+                btnPasswordToggle.Location = new Point(txtPassword.Right - 35, txtPassword.Top + (txtPassword.Height - btnPasswordToggle.Height) / 2);
+
+
+
+                chkRemember.Location = new Point(txtPassword.Left, txtPassword.Bottom + 20);
+
+                lblRemember.Location = new Point(chkRemember.Right + 5, txtPassword.Bottom + 22);
+
+                lblForgot.Location = new Point(txtPassword.Right - lblForgot.Width, txtPassword.Bottom + 22);
+
+
+
+                btnSignIn.Location = new Point(rightCenter - 175, lblForgot.Bottom + 40);
+
+
+
+                // Position Left Side (Welcome - Centered in the blue area)
+
+                // We adjust leftCenter slightly left because of the slant
+
+                int leftStartY = Math.Max(150, this.Height / 2 - 80);
+
+                // Center alignment: all elements centered in the blue panel
+                int bluePanelWidth = (int)(this.Width * 0.4); // Width of blue panel
+                int centerX = bluePanelWidth / 2; // Center of blue panel
+
+                lblWelcomeTitle.Location = new Point(centerX - lblWelcomeTitle.Width / 2, leftStartY);
+
+                lblWelcomeSubtitle.Location = new Point(centerX - lblWelcomeSubtitle.Width / 2, lblWelcomeTitle.Bottom + 20);
+
+                btnGoToSignUp.Location = new Point(centerX - btnGoToSignUp.Width / 2, lblWelcomeSubtitle.Bottom + 40);
+
+            };
+
+
+
+            this.ResumeLayout(false);
+
+        }
+
+
+
+        // === THE MAGICAL ANGLED BACKGROUND ===
+
+        protected override void OnPaint(PaintEventArgs e)
+
+        {
+
+            base.OnPaint(e);
+
+            Graphics g = e.Graphics;
+
+            g.SmoothingMode = SmoothingMode.AntiAlias;
+
+
+
+            // Calculate coordinates for the trapezoid
+
+            // Top width is 45%, Bottom width is 35% to create the slant
+
+            float topSplit = this.Width * 0.45f;
+
+            float botSplit = this.Width * 0.35f;
+
+
+
+            PointF[] bluePanelPoints = {
+
+                new PointF(0, 0),             // Top Left
+
+                new PointF(topSplit, 0),      // Top Split
+
+                new PointF(botSplit, this.Height), // Bottom Split (Angled left)
+
+                new PointF(0, this.Height)    // Bottom Left
+
+            };
+
+
+
+            using (SolidBrush brush = new SolidBrush(brandBlue))
+
+            {
+
+                g.FillPolygon(brush, bluePanelPoints);
+
+            }
+
+        }
+
+
+
+        private BunifuTextBox CreateModernTextBox(string placeholder, bool isPassword)
+
+        {
+
+            return new BunifuTextBox
+
+            {
+
+                PlaceholderText = placeholder,
+
+                BorderRadius = 10,
+
+                ForeColor = textDark,
+
+                Font = new Font("Segoe UI", 10F),
+
+                PasswordChar = isPassword ? '.' : '\0'  // Use dot character for password
+
+            };
+
+        }
+
+
+
+        private void FadeIn()
+
+        {
+
+            this.Opacity = 0;
+
+            System.Windows.Forms.Timer t = new System.Windows.Forms.Timer { Interval = 10 };
+
+            t.Tick += (s, e) => { if (this.Opacity < 1) this.Opacity += 0.05; else t.Stop(); };
+
+            t.Start();
+
+        }
+
+
+
+        private async void BtnLogin_Click(object? sender, EventArgs e)
+
+        {
+
+            if (string.IsNullOrWhiteSpace(txtEmail.Text) || string.IsNullOrWhiteSpace(txtPassword.Text))
+
+            {
+
+                MessageBox.Show("Please enter both email and password.", "Validation", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+
+                return;
+
+            }
+
+
+
+            // Disable button during login
+
+            btnSignIn.Text = "Signing in...";
+
+            btnSignIn.Enabled = false;
+
+
+
+            try
+
+            {
+
+                // Authenticate user
+
+                var loginDto = new LoginDto
+
+                {
+
+                    Email = txtEmail.Text.Trim().ToLower(), // Normalize email to lowercase
+
+                    Password = txtPassword.Text,
+
+                    RememberMe = chkRemember.Checked
+
+                };
+
+
+
+                if (string.IsNullOrWhiteSpace(loginDto.Email) || string.IsNullOrWhiteSpace(loginDto.Password))
+
+                {
+
+                    MessageBox.Show("Please enter both email and password.", "Validation", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+
+                    btnSignIn.Text = "LOG IN";
+
+                    btnSignIn.Enabled = true;
+
+                    return;
+
+                }
+
+
+
+                var user = await _userService.AuthenticateAsync(loginDto);
+
+
+
+                if (user == null)
+
+                {
+
+                    MessageBox.Show("Invalid email or password. Please check your credentials and try again.", "Login Failed", MessageBoxButtons.OK, MessageBoxIcon.Error);
+
+                    btnSignIn.Text = "LOG IN";
+
+                    btnSignIn.Enabled = true;
+
+                    txtPassword.Text = ""; // Clear password field
+
+                    txtPassword.Focus();
+
+                    return;
+
+                }
+
+
+
+                if (!user.IsActive)
+
+                {
+
+                    MessageBox.Show("Your account is inactive. Please contact administrator.", "Account Inactive", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+
+                    btnSignIn.Text = "LOG IN";
+
+                    btnSignIn.Enabled = true;
+
+                    return;
+
+                }
+
+
+
+                // Check if account is locked
+
+                if (user.LockedUntil.HasValue && user.LockedUntil.Value > DateTime.Now)
+
+                {
+
+                    var minutesLeft = (int)(user.LockedUntil.Value - DateTime.Now).TotalMinutes;
+
+                    MessageBox.Show($"Your account is temporarily locked. Please try again in {minutesLeft} minute(s).", "Account Locked", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+
+                    btnSignIn.Text = "LOG IN";
+
+                    btnSignIn.Enabled = true;
+
+                    return;
+
+                }
+
+
+
+                // Validate selected role matches user's role
+
+                string selectedRole = ddRole.SelectedItem?.ToString() ?? "User";
+
+                if (!user.Role.Equals(selectedRole, StringComparison.OrdinalIgnoreCase))
+
+                {
+
+                    MessageBox.Show($"You are trying to login as {selectedRole}, but your account is registered as {user.Role}. Please select the correct role.", "Role Mismatch", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+
+                    btnSignIn.Text = "LOG IN";
+
+                    btnSignIn.Enabled = true;
+
+                    return;
+
+                }
+
+
+
+                // Navigate based on role
+
+                this.Hide();
+
+                NavigateToDashboard(user);
+
+            }
+
+            catch (Exception ex)
+
+            {
+
+                MessageBox.Show($"An error occurred during login: {ex.Message}\n\nPlease check your connection and try again.", "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
+
+                btnSignIn.Text = "LOG IN";
+
+                btnSignIn.Enabled = true;
+
+            }
+
+        }
+
+
+
+        private void NavigateToDashboard(Domain.Entities.User user)
+
+        {
+
+            try
+
+            {
+
+                Form? dashboard = null;
+
+
+
+                // Navigate based on user role
+
+                switch (user.Role.ToLower())
+
+                {
+
+                    case "vendor":
+
+                        dashboard = _serviceProvider.GetRequiredService<VendorDashboardMainForm>();
+
+                        break;
+
+                    case "admin":
+
+                        try
+
+                        {
+
+                            dashboard = _serviceProvider.GetRequiredService<AdminDashboardMainForm>();
+
+                        }
+
+                        catch (Exception ex)
+
+                        {
+
+                            MessageBox.Show($"Error creating Admin Dashboard: {ex.Message}\n\nStack Trace:\n{ex.StackTrace}",
+
+                                "Admin Dashboard Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
+
+                            this.Show();
+
+                            return;
+
+                        }
+
+                        break;
+
+                    case "agent":
+
+                        try
+
+                        {
+
+                            dashboard = _serviceProvider.GetRequiredService<AgentDashboardMainForm>();
+
+                        }
+
+                        catch (Exception ex)
+
+                        {
+
+                            MessageBox.Show($"Error creating Agent Dashboard: {ex.Message}\n\nStack Trace:\n{ex.StackTrace}",
+
+                                "Agent Dashboard Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
+
+                            this.Show();
+
+                            return;
+
+                        }
+
+                        break;
+
+                    case "user":
+
+                    default:
+
+                        dashboard = _serviceProvider.GetRequiredService<PropertyManagementMainForm>();
+
+                        break;
+
+                }
+
+
+
+                if (dashboard != null)
+
+                {
+
+                    dashboard.Show();
+
+                }
+
+                else
+
+                {
+
+                    MessageBox.Show($"Unknown user role: {user.Role}", "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
+
+                    this.Show();
+
+                }
+
+            }
+
+            catch (Exception ex)
+
+            {
+
+                MessageBox.Show($"Error navigating to dashboard: {ex.Message}\n\nStack Trace:\n{ex.StackTrace}",
+
+                    "Navigation Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
+
+                this.Show();
+
+            }
+
+        }
+
+    }
+
+}

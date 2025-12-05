@@ -1,0 +1,17 @@
+C:\Users\LOQ\OneDrive\Desktop\Winform_RealEstate_Project\EstateXpert_WinForms_Skeleton\EstateXpert\EstateXpert.Infrastructure\bin\Debug\net8.0\EstateXpert.Infrastructure.deps.json
+C:\Users\LOQ\OneDrive\Desktop\Winform_RealEstate_Project\EstateXpert_WinForms_Skeleton\EstateXpert\EstateXpert.Infrastructure\bin\Debug\net8.0\EstateXpert.Infrastructure.dll
+C:\Users\LOQ\OneDrive\Desktop\Winform_RealEstate_Project\EstateXpert_WinForms_Skeleton\EstateXpert\EstateXpert.Infrastructure\bin\Debug\net8.0\EstateXpert.Infrastructure.pdb
+C:\Users\LOQ\OneDrive\Desktop\Winform_RealEstate_Project\EstateXpert_WinForms_Skeleton\EstateXpert\EstateXpert.Infrastructure\bin\Debug\net8.0\EstateXpert.Application.dll
+C:\Users\LOQ\OneDrive\Desktop\Winform_RealEstate_Project\EstateXpert_WinForms_Skeleton\EstateXpert\EstateXpert.Infrastructure\bin\Debug\net8.0\EstateXpert.Domain.dll
+C:\Users\LOQ\OneDrive\Desktop\Winform_RealEstate_Project\EstateXpert_WinForms_Skeleton\EstateXpert\EstateXpert.Infrastructure\bin\Debug\net8.0\EstateXpert.Application.pdb
+C:\Users\LOQ\OneDrive\Desktop\Winform_RealEstate_Project\EstateXpert_WinForms_Skeleton\EstateXpert\EstateXpert.Infrastructure\bin\Debug\net8.0\EstateXpert.Domain.pdb
+C:\Users\LOQ\OneDrive\Desktop\Winform_RealEstate_Project\EstateXpert_WinForms_Skeleton\EstateXpert\EstateXpert.Infrastructure\obj\Debug\net8.0\EstateXpert.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\LOQ\OneDrive\Desktop\Winform_RealEstate_Project\EstateXpert_WinForms_Skeleton\EstateXpert\EstateXpert.Infrastructure\obj\Debug\net8.0\EstateXpert.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\LOQ\OneDrive\Desktop\Winform_RealEstate_Project\EstateXpert_WinForms_Skeleton\EstateXpert\EstateXpert.Infrastructure\obj\Debug\net8.0\EstateXpert.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\LOQ\OneDrive\Desktop\Winform_RealEstate_Project\EstateXpert_WinForms_Skeleton\EstateXpert\EstateXpert.Infrastructure\obj\Debug\net8.0\EstateXpert.Infrastructure.AssemblyInfo.cs
+C:\Users\LOQ\OneDrive\Desktop\Winform_RealEstate_Project\EstateXpert_WinForms_Skeleton\EstateXpert\EstateXpert.Infrastructure\obj\Debug\net8.0\EstateXpert.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\LOQ\OneDrive\Desktop\Winform_RealEstate_Project\EstateXpert_WinForms_Skeleton\EstateXpert\EstateXpert.Infrastructure\obj\Debug\net8.0\EstateXp.C9844675.Up2Date
+C:\Users\LOQ\OneDrive\Desktop\Winform_RealEstate_Project\EstateXpert_WinForms_Skeleton\EstateXpert\EstateXpert.Infrastructure\obj\Debug\net8.0\EstateXpert.Infrastructure.dll
+C:\Users\LOQ\OneDrive\Desktop\Winform_RealEstate_Project\EstateXpert_WinForms_Skeleton\EstateXpert\EstateXpert.Infrastructure\obj\Debug\net8.0\refint\EstateXpert.Infrastructure.dll
+C:\Users\LOQ\OneDrive\Desktop\Winform_RealEstate_Project\EstateXpert_WinForms_Skeleton\EstateXpert\EstateXpert.Infrastructure\obj\Debug\net8.0\EstateXpert.Infrastructure.pdb
+C:\Users\LOQ\OneDrive\Desktop\Winform_RealEstate_Project\EstateXpert_WinForms_Skeleton\EstateXpert\EstateXpert.Infrastructure\obj\Debug\net8.0\ref\EstateXpert.Infrastructure.dll

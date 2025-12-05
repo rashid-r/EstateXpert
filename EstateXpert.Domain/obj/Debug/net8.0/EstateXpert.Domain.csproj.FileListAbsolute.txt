@@ -1,0 +1,12 @@
+C:\Users\LOQ\OneDrive\Desktop\Winform_RealEstate_Project\EstateXpert_WinForms_Skeleton\EstateXpert\EstateXpert.Domain\bin\Debug\net8.0\EstateXpert.Domain.deps.json
+C:\Users\LOQ\OneDrive\Desktop\Winform_RealEstate_Project\EstateXpert_WinForms_Skeleton\EstateXpert\EstateXpert.Domain\bin\Debug\net8.0\EstateXpert.Domain.dll
+C:\Users\LOQ\OneDrive\Desktop\Winform_RealEstate_Project\EstateXpert_WinForms_Skeleton\EstateXpert\EstateXpert.Domain\bin\Debug\net8.0\EstateXpert.Domain.pdb
+C:\Users\LOQ\OneDrive\Desktop\Winform_RealEstate_Project\EstateXpert_WinForms_Skeleton\EstateXpert\EstateXpert.Domain\obj\Debug\net8.0\EstateXpert.Domain.csproj.AssemblyReference.cache
+C:\Users\LOQ\OneDrive\Desktop\Winform_RealEstate_Project\EstateXpert_WinForms_Skeleton\EstateXpert\EstateXpert.Domain\obj\Debug\net8.0\EstateXpert.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\LOQ\OneDrive\Desktop\Winform_RealEstate_Project\EstateXpert_WinForms_Skeleton\EstateXpert\EstateXpert.Domain\obj\Debug\net8.0\EstateXpert.Domain.AssemblyInfoInputs.cache
+C:\Users\LOQ\OneDrive\Desktop\Winform_RealEstate_Project\EstateXpert_WinForms_Skeleton\EstateXpert\EstateXpert.Domain\obj\Debug\net8.0\EstateXpert.Domain.AssemblyInfo.cs
+C:\Users\LOQ\OneDrive\Desktop\Winform_RealEstate_Project\EstateXpert_WinForms_Skeleton\EstateXpert\EstateXpert.Domain\obj\Debug\net8.0\EstateXpert.Domain.csproj.CoreCompileInputs.cache
+C:\Users\LOQ\OneDrive\Desktop\Winform_RealEstate_Project\EstateXpert_WinForms_Skeleton\EstateXpert\EstateXpert.Domain\obj\Debug\net8.0\EstateXpert.Domain.dll
+C:\Users\LOQ\OneDrive\Desktop\Winform_RealEstate_Project\EstateXpert_WinForms_Skeleton\EstateXpert\EstateXpert.Domain\obj\Debug\net8.0\refint\EstateXpert.Domain.dll
+C:\Users\LOQ\OneDrive\Desktop\Winform_RealEstate_Project\EstateXpert_WinForms_Skeleton\EstateXpert\EstateXpert.Domain\obj\Debug\net8.0\EstateXpert.Domain.pdb
+C:\Users\LOQ\OneDrive\Desktop\Winform_RealEstate_Project\EstateXpert_WinForms_Skeleton\EstateXpert\EstateXpert.Domain\obj\Debug\net8.0\ref\EstateXpert.Domain.dll
