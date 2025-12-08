@@ -10,11 +10,11 @@ namespace EstateXpert.Presentation.Forms.SubForms.Agent
 {
     public partial class VisitDetailsDialog : Form
     {
-        private object _visitData;
+        private EstateXpert.Domain.Entities.Visit _visit;
 
-        public VisitDetailsDialog(object visitData)
+        public VisitDetailsDialog(EstateXpert.Domain.Entities.Visit visit)
         {
-            _visitData = visitData;
+            _visit = visit ?? throw new ArgumentNullException(nameof(visit));
             InitializeComponent();
             BuildUI();
         }
@@ -63,25 +63,26 @@ namespace EstateXpert.Presentation.Forms.SubForms.Agent
             // Property Section
             var lblPropTitle = new Label { Text = "Property Information", Font = new Font("Segoe UI", 12F, FontStyle.Bold), Location = new Point(0, yPos), AutoSize = true };
             yPos += 30;
-            var lblProperty = new Label { Text = "Property: Luxury Villa in Kochi", Font = new Font("Segoe UI", 10F), Location = new Point(0, yPos), AutoSize = true };
+            var lblProperty = new Label { Text = $"Property: {_visit.PropertyTitle ?? "N/A"}", Font = new Font("Segoe UI", 10F), Location = new Point(0, yPos), AutoSize = true };
             yPos += 25;
-            var lblAddress = new Label { Text = "Address: 123 Main St, Kochi", Font = new Font("Segoe UI", 10F), Location = new Point(0, yPos), AutoSize = true };
+            // Visit entity doesn't have Address currently, so we use a placeholder or remove it. Keeping placeholder as "N/A" for safety.
+            var lblAddress = new Label { Text = "Address: See Property Details", Font = new Font("Segoe UI", 10F), Location = new Point(0, yPos), AutoSize = true };
             yPos += 40;
 
             // Buyer Section
             var lblBuyerTitle = new Label { Text = "Buyer Information", Font = new Font("Segoe UI", 12F, FontStyle.Bold), Location = new Point(0, yPos), AutoSize = true };
             yPos += 30;
-            var lblBuyerName = new Label { Text = "Name: John Doe", Font = new Font("Segoe UI", 10F), Location = new Point(0, yPos), AutoSize = true };
+            var lblBuyerName = new Label { Text = $"Name: {_visit.BuyerFullName ?? _visit.BuyerName ?? "N/A"}", Font = new Font("Segoe UI", 10F), Location = new Point(0, yPos), AutoSize = true };
             yPos += 25;
-            var lblBuyerPhone = new Label { Text = "Phone: 9876543210", Font = new Font("Segoe UI", 10F), Location = new Point(0, yPos), AutoSize = true };
+            var lblBuyerPhone = new Label { Text = $"Phone: {_visit.BuyerPhone ?? "N/A"}", Font = new Font("Segoe UI", 10F), Location = new Point(0, yPos), AutoSize = true };
             yPos += 40;
 
             // Visit Section
             var lblVisitTitle = new Label { Text = "Visit Information", Font = new Font("Segoe UI", 12F, FontStyle.Bold), Location = new Point(0, yPos), AutoSize = true };
             yPos += 30;
-            var lblScheduledDate = new Label { Text = "Scheduled Date: " + DateTime.Now.AddHours(2).ToString("MMM dd, yyyy hh:mm tt"), Font = new Font("Segoe UI", 10F), Location = new Point(0, yPos), AutoSize = true };
+            var lblScheduledDate = new Label { Text = "Scheduled Date: " + (_visit.ScheduledDate?.ToString("MMM dd, yyyy hh:mm tt") ?? "N/A"), Font = new Font("Segoe UI", 10F), Location = new Point(0, yPos), AutoSize = true };
             yPos += 25;
-            var lblStatus = new Label { Text = "Status: Scheduled", Font = new Font("Segoe UI", 10F), Location = new Point(0, yPos), AutoSize = true };
+            var lblStatus = new Label { Text = $"Status: {_visit.Status}", Font = new Font("Segoe UI", 10F), Location = new Point(0, yPos), AutoSize = true };
 
             pnlDetails.Controls.Add(lblStatus);
             pnlDetails.Controls.Add(lblScheduledDate);

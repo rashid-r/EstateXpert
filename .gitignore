@@ -5,7 +5,8 @@
 [Rr]elease/
 *.dll
 *.pdb
-*.exe
+# Allow Release .exe files to be committed
+!EstateXpert_WinForms_Skeleton/EstateXpert/EstateXpert/bin/Release/**/*.exe
 
 # Visual Studio
 .vs/

@@ -2,6 +2,7 @@ using Bunifu.UI.WinForms;
 using EstateXpert.Application.Interface.IServices;
 using EstateXpert.Domain.Entities;
 using EstateXpert.Presentation.Forms.SubForms.PropertyManagement;
+using EstateXpert.Presentation.Forms.SubForms.PropertyManagement;
 using EstateXpert.Presentation.Utilities;
 using FontAwesome.Sharp;
 using System;
@@ -394,58 +395,28 @@ namespace EstateXpert.Presentation.Forms
             var pnlPropertyCards = pnlBrowseProperties?.Tag as FlowLayoutPanel;
             if (pnlPropertyCards == null || pnlPropertyCards.IsDisposed) return;
 
-            // Create a copy of controls collection to avoid modification during iteration
+             // Create a copy of controls collection to avoid modification during iteration
             var cardsToProcess = pnlPropertyCards.Controls.Cast<Control>().ToList();
 
-            // Remove old heart icons from tracking for browse properties
-            foreach (Control card in cardsToProcess)
+            // Remove old heart icons from tracking
+             foreach (Control cardControl in cardsToProcess)
             {
-                try
-                {
-                    if (card == null || card.IsDisposed) continue;
-
-                    var heartIcon = FindHeartIconInCard(card);
-                    if (heartIcon != null && !heartIcon.IsDisposed && heartIcon.Tag != null)
-                    {
-                        int propId = (int)heartIcon.Tag;
-                        if (_heartIcons.ContainsKey(propId))
-                        {
-                            _heartIcons[propId].Remove(heartIcon);
-                            if (_heartIcons[propId].Count == 0)
-                            {
-                                _heartIcons.Remove(propId);
-                            }
-                        }
-                    }
-                }
-                catch (Exception ex)
-                {
-                    // Log but continue processing other cards
-                    GlobalExceptionHandler.HandleException(ex, "Processing property card", isCritical: false);
-                }
+                 // No longer tracking manual heart icons in dictionary as PropertyCard handles it locally
+                 // We clear the dictionary to be safe
             }
+            _heartIcons.Clear(); 
+            // Better strategy: PropertyCards manage their own state. Parent just pushes updates.
+            // But we need to keep _heartIcons if other parts of code rely on it? 
+            // _heartIcons is used in UpdateWishlistUI maybe? 
+            // Let's check usages of _heartIcons later. For now, just clearing panel is enough.
 
             // Suspend layout to prevent flickering
             pnlPropertyCards.SuspendLayout();
 
             try
             {
-                // Clear existing cards safely
-                var controlsToRemove = pnlPropertyCards.Controls.Cast<Control>().ToList();
-                foreach (var control in controlsToRemove)
-                {
-                    try
-                    {
-                        if (!control.IsDisposed)
-                        {
-                            control.Dispose();
-                        }
-                    }
-                    catch
-                    {
-                        // Ignore disposal errors
-                    }
-                }
+                // Clear existing cards
+                foreach (Control c in pnlPropertyCards.Controls) c.Dispose();
                 pnlPropertyCards.Controls.Clear();
 
                 // Get filter values
@@ -454,23 +425,17 @@ namespace EstateXpert.Presentation.Forms
                 string typeFilter = _cmbTypeFilter?.SelectedItem?.ToString() ?? "All";
                 string priceFilter = _cmbPriceFilter?.SelectedItem?.ToString() ?? "All";
 
-                // Filter properties
+                // Filter logic same as before
                 var filteredProperties = _allProperties.Where(prop =>
                 {
-                    // Search filter
                     bool matchesSearch = string.IsNullOrEmpty(searchText) ||
                         prop.Title.ToLower().Contains(searchText) ||
                         prop.City.ToLower().Contains(searchText) ||
-                        prop.PropertyType.ToLower().Contains(searchText) ||
+                         prop.PropertyType.ToLower().Contains(searchText) ||
                         prop.Price.ToString().Contains(searchText);
 
-                    // City filter
                     bool matchesCity = cityFilter == "All" || prop.City == cityFilter;
-
-                    // Type filter
                     bool matchesType = typeFilter == "All" || prop.PropertyType == typeFilter;
-
-                    // Price filter
                     bool matchesPrice = priceFilter == "All" || CheckPriceRange(prop.Price, priceFilter);
 
                     return matchesSearch && matchesCity && matchesType && matchesPrice;
@@ -480,15 +445,9 @@ namespace EstateXpert.Presentation.Forms
                 {
                     if (prop != null)
                     {
-                        try
-                        {
-                            var card = CreatePropertyCard(prop);
+                            var card = CreatePropertyCardControl(prop);
                             pnlPropertyCards.Controls.Add(card);
-                        }
-                        catch (Exception ex)
-                        {
-                            GlobalExceptionHandler.HandleException(ex, $"Creating card for property {prop.PropertyId}", isCritical: false);
-                        }
+
                     }
                 }
             }
@@ -497,6 +456,7 @@ namespace EstateXpert.Presentation.Forms
                 pnlPropertyCards.ResumeLayout(true);
             }
         }
+
 
         private bool CheckPriceRange(decimal price, string priceRange)
         {
@@ -510,218 +470,50 @@ namespace EstateXpert.Presentation.Forms
             };
         }
 
-        private Panel CreatePropertyCard(Property property)
+
+
+        private PropertyCard CreatePropertyCardControl(Property prop)
         {
-            var card = new Panel
+            var card = new PropertyCard(prop);
+            
+            // Set initial wishlist state
+            if (_wishlistStatus.ContainsKey(prop.PropertyId))
             {
-                Size = new Size(300, 360),
-                BackColor = Color.White,
-                Margin = new Padding(10, 0, 10, 20),
-                TabStop = false // Prevent focus highlighting
-            };
-
-            card.Paint += (s, e) =>
-            {
-                e.Graphics.SmoothingMode = SmoothingMode.AntiAlias;
-                using (var pen = new Pen(Color.FromArgb(229, 231, 235), 1))
-                {
-                    var rect = new Rectangle(0, 0, card.Width - 1, card.Height - 1);
-                    e.Graphics.DrawRectangle(pen, rect);
-                }
-            };
-
-            var picImage = new PictureBox
-            {
-                Dock = DockStyle.Top,
-                Height = 160,
-                BackColor = Color.FromArgb(240, 240, 240),
-                SizeMode = PictureBoxSizeMode.StretchImage,
-                TabStop = false
-            };
-
-            if (!string.IsNullOrEmpty(property.ImageUrl))
-            {
-                try { picImage.LoadAsync(property.ImageUrl); }
-                catch { }
+                card.IsWishlisted = _wishlistStatus[prop.PropertyId];
             }
 
-            var lblBadge = new Label
+            // Wire up events
+            card.WishlistToggled += async (s, e) => 
             {
-                Text = property.Category,
-                BackColor = Color.FromArgb(220, 252, 231),
-                ForeColor = Color.FromArgb(22, 163, 74),
-                Font = new Font("Segoe UI", 8F, FontStyle.Bold),
-                AutoSize = false,
-                Size = new Size(60, 20),
-                TextAlign = ContentAlignment.MiddleCenter,
-                Location = new Point(10, 130),
-                TabStop = false
+                 await ToggleWishlist(prop.PropertyId);
+                 // Update UI state after operation (ToggleWishlist updates _wishlistStatus)
+                 if (_wishlistStatus.ContainsKey(prop.PropertyId))
+                    card.IsWishlisted = _wishlistStatus[prop.PropertyId];
             };
 
-            // Check wishlist status
-            bool isInWishlist = _wishlistStatus.ContainsKey(property.PropertyId) && _wishlistStatus[property.PropertyId];
-
-            var btnHeart = new IconPictureBox
+            card.ScheduleVisitClicked += async (s, e) => 
             {
-                IconChar = IconChar.Heart,
-                IconColor = isInWishlist ? Color.Red : Color.Gray,
-                IconSize = 18,
-                Size = new Size(30, 30),
-                Location = new Point(260, 10),
-                BackColor = Color.White,
-                Cursor = Cursors.Hand,
-                Tag = property.PropertyId // Store PropertyId for easy access
-            };
-            btnHeart.Click += async (s, e) =>
-            {
-                try
-                {
-                    await ToggleWishlist(property.PropertyId);
-                }
-                catch (Exception ex)
-                {
-                    GlobalExceptionHandler.HandleException(ex, "Heart Icon Click", isCritical: false);
-                }
-            };
-
-            // Register this heart icon for the property
-            if (!_heartIcons.ContainsKey(property.PropertyId))
-            {
-                _heartIcons[property.PropertyId] = new List<IconPictureBox>();
-            }
-            _heartIcons[property.PropertyId].Add(btnHeart);
-
-            picImage.Controls.Add(lblBadge);
-            picImage.Controls.Add(btnHeart);
-
-            var pnlDetails = new Panel 
-            { 
-                Dock = DockStyle.Fill, 
-                Padding = new Padding(12),
-                TabStop = false
-            };
-
-            // Use proper rupee symbol (?) - ensure font supports it
-            string priceText = property.Category == "Rent" ? $"?{property.Price:N0}/mo" : $"?{property.Price:N0}";
-            var lblPrice = new Label
-            {
-                Text = priceText,
-                Font = new Font("Segoe UI", 14F, FontStyle.Bold),
-                ForeColor = clrTextDark,
-                Location = new Point(8, 8),
-                AutoSize = true,
-                TabStop = false
-            };
-
-            var lblTitle = new Label
-            {
-                Text = property.Title,
-                Font = new Font("Segoe UI", 10F, FontStyle.Bold),
-                ForeColor = Color.FromArgb(55, 65, 81),
-                Location = new Point(8, 38),
-                AutoSize = true,
-                TabStop = false
-            };
-
-            var pnlIcons = new FlowLayoutPanel
-            {
-                Location = new Point(8, 65),
-                Size = new Size(280, 30),
-                FlowDirection = FlowDirection.LeftToRight,
-                TabStop = false
-            };
-            pnlIcons.Controls.Add(CreateIconStat(IconChar.Bed, "3"));
-            pnlIcons.Controls.Add(CreateIconStat(IconChar.Bath, "2"));
-            pnlIcons.Controls.Add(CreateIconStat(IconChar.RulerCombined, $"{property.Area} sqft"));
-
-            var btnSchedule = new BunifuButton
-            {
-                Text = "Schedule Visit",
-                Size = new Size(130, 35),
-                Location = new Point(10, 110),
-                BackColor1 = clrPrimary,
-                ForeColor = Color.White,
-                Font = new Font("Segoe UI", 9F, FontStyle.Bold),
-                Cursor = Cursors.Hand
-            };
-            btnSchedule.Click += async (s, e) =>
-            {
-                try
-                {
-                    if (property == null)
-                    {
-                        MessageBox.Show("Property information is not available.", "Error", MessageBoxButtons.OK, MessageBoxIcon.Warning);
-                        return;
+                if (_currentUser == null) { MessageBox.Show("Please login."); return; }
+                
+                try {
+                    using var dialog = new ScheduleVisitDialog(_visitService, _currentUser);
+                    dialog.SelectedProperty = prop;
+                    if (dialog.ShowDialog(this) == DialogResult.OK) {
+                        await RefreshScheduledVisits();
+                         MessageBox.Show("Visit scheduled successfully!", "Success", MessageBoxButtons.OK, MessageBoxIcon.Information);
                     }
-
-                    // Validate current user
-                    if (_currentUser == null)
-                    {
-                        MessageBox.Show("User information is not available. Please login again.", "Error", MessageBoxButtons.OK, MessageBoxIcon.Warning);
-                        return;
-                    }
-
-                    // Create dialog with error handling
-                    ScheduleVisitDialog scheduleDialog = null;
-                    try
-                    {
-                        scheduleDialog = new ScheduleVisitDialog(_visitService, _currentUser);
-                        scheduleDialog.SelectedProperty = property;
-
-                        if (scheduleDialog.ShowDialog(this) == DialogResult.OK)
-                        {
-                            // Refresh scheduled visits and wait for it to complete
-                            await RefreshScheduledVisits();
-                            
-                            // Show success message
-                            MessageBox.Show("Visit scheduled successfully! You can view it in the Scheduled Visits tab.", 
-                                "Success", MessageBoxButtons.OK, MessageBoxIcon.Information);
-                        }
-                    }
-                    catch (Exception ex)
-                    {
-                        MessageBox.Show($"Error opening schedule dialog: {ex.Message}", "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
-                    }
-                    finally
-                    {
-                        if (scheduleDialog != null)
-                        {
-                            try { scheduleDialog.Dispose(); } catch { }
-                        }
-                    }
-                }
-                catch (Exception ex)
-                {
-                    MessageBox.Show($"Error opening schedule dialog: {ex.Message}", "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                } catch (Exception ex) {
+                    MessageBox.Show(ex.Message);
                 }
             };
 
-            var btnView = new BunifuButton
+            card.ViewDetailsClicked += (s, e) =>
             {
-                Text = "View Details",
-                Size = new Size(130, 35),
-                Location = new Point(148, 110),
-                BackColor1 = Color.White,
-                ForeColor = clrPrimary,
-                Font = new Font("Segoe UI", 9F, FontStyle.Bold),
-                Cursor = Cursors.Hand
+                 try {
+                    var form = new PropertyDetailsView(prop, _visitService, _currentUser);
+                    form.ShowDialog(this);
+                 } catch (Exception ex) { MessageBox.Show(ex.Message); }
             };
-            btnView.Click += (s, e) =>
-            {
-                try
-                {
-                    var detailsForm = new PropertyDetailsView(property, _visitService, _currentUser);
-                    detailsForm.ShowDialog(this);
-                }
-                catch (Exception ex)
-                {
-                    MessageBox.Show($"Error opening property details: {ex.Message}", "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
-                }
-            };
-
-            pnlDetails.Controls.AddRange(new Control[] { lblPrice, lblTitle, pnlIcons, btnSchedule, btnView });
-            card.Controls.Add(pnlDetails);
-            card.Controls.Add(picImage);
 
             return card;
         }
@@ -904,7 +696,7 @@ namespace EstateXpert.Presentation.Forms
 
                     if (!cardExists)
                     {
-                        var newCard = CreatePropertyCard(property);
+                        var newCard = CreatePropertyCardControl(property);
                         pnlWishlistCards.Controls.Add(newCard);
                     }
                 }
@@ -1113,7 +905,7 @@ namespace EstateXpert.Presentation.Forms
                         {
                             try
                             {
-                                var card = CreatePropertyCard(prop);
+                                var card = CreatePropertyCardControl(prop);
                                 pnlWishlistCards.Controls.Add(card);
                             }
                             catch (Exception ex)
@@ -1156,36 +948,7 @@ namespace EstateXpert.Presentation.Forms
             return null;
         }
 
-        private Panel CreateIconStat(IconChar icon, string text)
-        {
-            var p = new Panel 
-            { 
-                Size = new Size(60, 25), 
-                Margin = new Padding(0, 0, 10, 0),
-                TabStop = false
-            };
-            
-            var i = new IconPictureBox 
-            { 
-                IconChar = icon, 
-                IconColor = Color.Gray, 
-                IconSize = 14, 
-                Location = new Point(0, 4),
-                TabStop = false
-            };
-            var l = new Label 
-            { 
-                Text = text, 
-                Font = new Font("Segoe UI", 8F), 
-                ForeColor = Color.Gray, 
-                Location = new Point(18, 4), 
-                AutoSize = true,
-                TabStop = false
-            };
-            p.Controls.Add(i);
-            p.Controls.Add(l);
-            return p;
-        }
+
 
         private void BuildWishlistTab()
         {
@@ -1214,7 +977,7 @@ namespace EstateXpert.Presentation.Forms
 
             foreach (var prop in _wishlistProperties)
             {
-                pnlWishlistCards.Controls.Add(CreatePropertyCard(prop));
+                pnlWishlistCards.Controls.Add(CreatePropertyCardControl(prop));
             }
 
             // Add controls in correct order

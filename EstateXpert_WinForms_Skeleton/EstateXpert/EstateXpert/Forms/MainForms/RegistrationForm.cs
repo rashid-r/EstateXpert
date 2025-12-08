@@ -44,8 +44,8 @@ namespace EstateXpert.Presentation.Forms
         private BunifuButton btnGoToSignIn = null!;
 
         // Colors
-        private readonly Color brandBlue = Color.FromArgb(67, 97, 238);
-        private readonly Color textDark = Color.FromArgb(30, 41, 59);
+        // Colors now used from UIConstants
+
 
         public RegistrationForm(IServiceProvider serviceProvider)
         {
@@ -78,7 +78,7 @@ namespace EstateXpert.Presentation.Forms
                 BackColor = Color.Transparent
             };
             btnMinimize.Click += (s, e) => this.WindowState = FormWindowState.Minimized;
-            btnMinimize.MouseEnter += (s, e) => btnMinimize.IconColor = brandBlue;
+            btnMinimize.MouseEnter += (s, e) => btnMinimize.IconColor = UIConstants.BrandColor;
             btnMinimize.MouseLeave += (s, e) => btnMinimize.IconColor = Color.Gray;
 
             btnClose = new IconPictureBox
@@ -101,7 +101,7 @@ namespace EstateXpert.Presentation.Forms
             {
                 Text = "Create Account",
                 Font = new Font("Segoe UI", 28F, FontStyle.Bold),
-                ForeColor = brandBlue,
+                ForeColor = UIConstants.BrandColor,
                 AutoSize = true
             };
 
@@ -127,7 +127,7 @@ namespace EstateXpert.Presentation.Forms
             {
                 Size = new Size(350, 40),
                 BorderRadius = 10,
-                ForeColor = textDark,
+                ForeColor = UIConstants.TextDark,
                 Font = new Font("Segoe UI", 10F),
                 BackColor = Color.White
             };
@@ -190,7 +190,7 @@ namespace EstateXpert.Presentation.Forms
             btnSignUp.OnIdleState.BorderRadius = 35;
             btnSignUp.OnIdleState.BorderStyle = BunifuButton.BorderStyles.Solid;
             btnSignUp.OnIdleState.BorderThickness = 1;
-            btnSignUp.OnIdleState.FillColor = brandBlue;
+            btnSignUp.OnIdleState.FillColor = UIConstants.BrandColor;
             btnSignUp.OnIdleState.ForeColor = Color.White;
             btnSignUp.OnIdleState.IconLeftImage = null;
             btnSignUp.OnIdleState.IconRightImage = null;
@@ -200,7 +200,7 @@ namespace EstateXpert.Presentation.Forms
             btnSignUp.onHoverState.BorderRadius = 35;
             btnSignUp.onHoverState.BorderStyle = BunifuButton.BorderStyles.Solid;
             btnSignUp.onHoverState.BorderThickness = 1;
-            btnSignUp.onHoverState.FillColor = Color.FromArgb(50, 80, 220); // Darker blue
+            btnSignUp.onHoverState.FillColor = UIConstants.ButtonHoverColor; // Darker blue
             btnSignUp.onHoverState.ForeColor = Color.White;
             btnSignUp.onHoverState.IconLeftImage = null;
             btnSignUp.onHoverState.IconRightImage = null;
@@ -210,7 +210,7 @@ namespace EstateXpert.Presentation.Forms
             btnSignUp.OnPressedState.BorderRadius = 35;
             btnSignUp.OnPressedState.BorderStyle = BunifuButton.BorderStyles.Solid;
             btnSignUp.OnPressedState.BorderThickness = 1;
-            btnSignUp.OnPressedState.FillColor = brandBlue;
+            btnSignUp.OnPressedState.FillColor = UIConstants.BrandColor;
             btnSignUp.OnPressedState.ForeColor = Color.White;
             btnSignUp.OnPressedState.IconLeftImage = null;
             btnSignUp.OnPressedState.IconRightImage = null;
@@ -266,7 +266,7 @@ namespace EstateXpert.Presentation.Forms
             btnGoToSignIn.OnIdleState.BorderStyle = BunifuButton.BorderStyles.Solid;
             btnGoToSignIn.OnIdleState.BorderThickness = 1;
             btnGoToSignIn.OnIdleState.FillColor = Color.White;
-            btnGoToSignIn.OnIdleState.ForeColor = brandBlue; // Text Blue
+            btnGoToSignIn.OnIdleState.ForeColor = UIConstants.BrandColor; // Text Blue
             btnGoToSignIn.OnIdleState.IconLeftImage = null;
             btnGoToSignIn.OnIdleState.IconRightImage = null;
 
@@ -276,7 +276,7 @@ namespace EstateXpert.Presentation.Forms
             btnGoToSignIn.onHoverState.BorderStyle = BunifuButton.BorderStyles.Solid;
             btnGoToSignIn.onHoverState.BorderThickness = 1;
             btnGoToSignIn.onHoverState.FillColor = Color.FromArgb(240, 240, 240);
-            btnGoToSignIn.onHoverState.ForeColor = brandBlue;
+            btnGoToSignIn.onHoverState.ForeColor = UIConstants.BrandColor;
             btnGoToSignIn.onHoverState.IconLeftImage = null;
             btnGoToSignIn.onHoverState.IconRightImage = null;
 
@@ -286,7 +286,7 @@ namespace EstateXpert.Presentation.Forms
             btnGoToSignIn.OnPressedState.BorderStyle = BunifuButton.BorderStyles.Solid;
             btnGoToSignIn.OnPressedState.BorderThickness = 1;
             btnGoToSignIn.OnPressedState.FillColor = Color.White;
-            btnGoToSignIn.OnPressedState.ForeColor = brandBlue;
+            btnGoToSignIn.OnPressedState.ForeColor = UIConstants.BrandColor;
             btnGoToSignIn.OnPressedState.IconLeftImage = null;
             btnGoToSignIn.OnPressedState.IconRightImage = null;
 
@@ -301,7 +301,7 @@ namespace EstateXpert.Presentation.Forms
             var signInIcon = new IconPictureBox
             {
                 IconChar = IconChar.SignInAlt,
-                IconColor = brandBlue,
+                IconColor = UIConstants.BrandColor,
                 IconSize = 16,
                 Size = new Size(20, 20),
                 Location = new Point(15, 10),
@@ -384,7 +384,7 @@ namespace EstateXpert.Presentation.Forms
                 new PointF(0, this.Height)
             };
 
-            using (SolidBrush brush = new SolidBrush(brandBlue))
+            using (SolidBrush brush = new SolidBrush(UIConstants.BrandColor))
             {
                 g.FillPolygon(brush, bluePanelPoints);
             }
@@ -395,7 +395,7 @@ namespace EstateXpert.Presentation.Forms
             IconPictureBox pb = new IconPictureBox
             {
                 IconChar = icon,
-                IconColor = textDark,
+                IconColor = UIConstants.TextDark,
                 IconSize = 24,
                 Size = new Size(40, 40),
                 Location = new Point(x + 20, 0),
@@ -411,7 +411,7 @@ namespace EstateXpert.Presentation.Forms
             {
                 PlaceholderText = placeholder,
                 BorderRadius = 10,
-                ForeColor = textDark,
+                ForeColor = UIConstants.TextDark,
                 Font = new Font("Segoe UI", 10F),
                 PasswordChar = isPassword ? '\u25CF' : '\0'
             };
@@ -428,7 +428,7 @@ namespace EstateXpert.Presentation.Forms
                     if (textBox.Text == placeholder)
                     {
                         textBox.Text = "";
-                        textBox.ForeColor = textDark;
+                        textBox.ForeColor = UIConstants.TextDark;
                         textBox.PasswordChar = '\u25CF';
                     }
                 };

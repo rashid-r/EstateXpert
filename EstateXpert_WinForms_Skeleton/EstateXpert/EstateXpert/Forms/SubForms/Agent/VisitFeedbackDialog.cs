@@ -10,13 +10,13 @@ namespace EstateXpert.Presentation.Forms.SubForms.Agent
 {
     public partial class VisitFeedbackDialog : Form
     {
-        private object _visitData;
+        private EstateXpert.Domain.Entities.Visit _visit;
         private BunifuTextBox txtFeedback;
         private ComboBox cmbOutcome;
 
-        public VisitFeedbackDialog(object visitData)
+        public VisitFeedbackDialog(EstateXpert.Domain.Entities.Visit visit)
         {
-            _visitData = visitData;
+            _visit = visit ?? throw new ArgumentNullException(nameof(visit));
             InitializeComponent();
             BuildUI();
         }
@@ -63,7 +63,7 @@ namespace EstateXpert.Presentation.Forms.SubForms.Agent
             int yPos = 20;
 
             // Property Info
-            var lblProperty = new Label { Text = "Property: Luxury Villa in Kochi", Font = new Font("Segoe UI", 11F, FontStyle.Bold), Location = new Point(0, yPos), AutoSize = true };
+            var lblProperty = new Label { Text = $"Property: {_visit.PropertyTitle ?? "N/A"}", Font = new Font("Segoe UI", 11F, FontStyle.Bold), Location = new Point(0, yPos), AutoSize = true };
             yPos += 35;
 
             // Outcome Selection

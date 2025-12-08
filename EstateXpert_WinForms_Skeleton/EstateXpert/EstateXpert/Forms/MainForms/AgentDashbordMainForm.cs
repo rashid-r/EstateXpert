@@ -39,7 +39,7 @@ namespace EstateXpert.Presentation.Forms
         internal Dictionary<string, Panel> _navButtons = new Dictionary<string, Panel>(); // Store navigation buttons by tab name
 
         // Mock Data
-        private List<VisitData> _visits = new List<VisitData>();
+        private List<Visit> _visits = new List<Visit>();
         private List<CommissionData> _commissions = new List<CommissionData>();
 
         private readonly IVisitService _visitService;
@@ -73,28 +73,19 @@ namespace EstateXpert.Presentation.Forms
                 if (_visitService != null)
                 {
                     var visits = await _visitService.GetAllVisitsAsync();
-                    _visits = visits.Select(v => new VisitData
-                    {
-                        VisitId = v.VisitId,
-                        PropertyTitle = v.PropertyTitle ?? "Property",
-                        BuyerName = v.BuyerFullName ?? v.BuyerName ?? "Client",
-                        BuyerPhone = v.BuyerPhone ?? "",
-                        ScheduledDate = v.ScheduledDate ?? DateTime.Now,
-                        Status = v.Status ?? "Scheduled",
-                        Address = "N/A"
-                    }).ToList();
+                    _visits = visits.ToList();
                 }
             }
             catch
             {
                 // Fallback to mock data on error
-                _visits = new List<VisitData>
+                _visits = new List<Visit>
                 {
-                    new VisitData { VisitId = 1, PropertyTitle = "Luxury Villa in Kochi", BuyerName = "John Doe", BuyerPhone = "9876543210", ScheduledDate = DateTime.Now.AddHours(2), Status = "Completed", Address = "123 Main St, Kochi" },
-                    new VisitData { VisitId = 2, PropertyTitle = "Modern Apartment", BuyerName = "Jane Smith", BuyerPhone = "9876543211", ScheduledDate = DateTime.Now.AddHours(5), Status = "Completed", Address = "456 Park Ave, Trivandrum" },
-                    new VisitData { VisitId = 3, PropertyTitle = "Seaside Bungalow", BuyerName = "Bob Johnson", BuyerPhone = "9876543212", ScheduledDate = DateTime.Now.AddHours(8), Status = "Scheduled", Address = "789 Beach Rd, Calicut" },
-                    new VisitData { VisitId = 4, PropertyTitle = "City Center Flat", BuyerName = "Alice Brown", BuyerPhone = "9876543213", ScheduledDate = DateTime.Now.AddHours(10), Status = "Scheduled", Address = "321 Downtown, Kochi" },
-                    new VisitData { VisitId = 5, PropertyTitle = "Garden View House", BuyerName = "Charlie Wilson", BuyerPhone = "9876543214", ScheduledDate = DateTime.Now.AddHours(12), Status = "Scheduled", Address = "555 Garden Lane, Kochi" }
+                    new Visit { VisitId = 1, PropertyTitle = "Luxury Villa in Kochi", BuyerFullName = "John Doe", BuyerPhone = "9876543210", ScheduledDate = DateTime.Now.AddHours(2), Status = "Completed", PropertyId = 0 }, // Address not in Visit
+                    new Visit { VisitId = 2, PropertyTitle = "Modern Apartment", BuyerFullName = "Jane Smith", BuyerPhone = "9876543211", ScheduledDate = DateTime.Now.AddHours(5), Status = "Completed", PropertyId = 0 },
+                    new Visit { VisitId = 3, PropertyTitle = "Seaside Bungalow", BuyerFullName = "Bob Johnson", BuyerPhone = "9876543212", ScheduledDate = DateTime.Now.AddHours(8), Status = "Scheduled", PropertyId = 0 },
+                    new Visit { VisitId = 4, PropertyTitle = "City Center Flat", BuyerFullName = "Alice Brown", BuyerPhone = "9876543213", ScheduledDate = DateTime.Now.AddHours(10), Status = "Scheduled", PropertyId = 0 },
+                    new Visit { VisitId = 5, PropertyTitle = "Garden View House", BuyerFullName = "Charlie Wilson", BuyerPhone = "9876543214", ScheduledDate = DateTime.Now.AddHours(12), Status = "Scheduled", PropertyId = 0 }
                 };
 
                 _commissions = new List<CommissionData>
@@ -254,8 +245,8 @@ namespace EstateXpert.Presentation.Forms
             };
             pnlKPIStrip.Tag = "KPIStrip";
 
-            int visitsToday = _visits.Count(v => v.ScheduledDate.Date == DateTime.Now.Date);
-            int completedVisits = _visits.Count(v => v.ScheduledDate.Date == DateTime.Now.Date && v.Status == "Completed");
+            int visitsToday = _visits.Count(v => v.ScheduledDate?.Date == DateTime.Now.Date);
+            int completedVisits = _visits.Count(v => v.ScheduledDate?.Date == DateTime.Now.Date && v.Status == "Completed");
             int remainingVisits = visitsToday - completedVisits;
             int pendingActions = _visits.Count(v => v.Status == "Pending");
             decimal totalEarnings = _commissions.Where(c => c.Status == "Paid" && c.Date.Month == DateTime.Now.Month && c.Date.Year == DateTime.Now.Year).Sum(c => c.Amount);
@@ -275,7 +266,7 @@ namespace EstateXpert.Presentation.Forms
             };
 
             // Left: Visit Schedule Table
-            var todayVisits = _visits.Where(v => v.ScheduledDate.Date == DateTime.Now.Date).Take(5).ToList();
+            var todayVisits = _visits.Where(v => v.ScheduledDate?.Date == DateTime.Now.Date).Take(5).ToList();
             if (todayVisits.Count == 0)
             {
                 // Add some sample visits for today if none exist
@@ -526,7 +517,7 @@ namespace EstateXpert.Presentation.Forms
             return card;
         }
 
-        private Panel CreateTableCard(string title, List<VisitData> visits)
+        private Panel CreateTableCard(string title, List<Visit> visits)
         {
             var card = new RoundedPanel
             {
@@ -587,9 +578,9 @@ namespace EstateXpert.Presentation.Forms
                     BackColor = Color.White 
                 };
                 
-                AddTableLabel(row, visit.ScheduledDate.ToString("h:mm tt"), 10, false);
-                AddTableLabel(row, visit.BuyerName ?? "Client", 100, false);
-                AddTableLabel(row, visit.Address ?? "Property Address", 280, false);
+                AddTableLabel(row, visit.ScheduledDate?.ToString("h:mm tt") ?? "--", 10, false);
+                AddTableLabel(row, visit.BuyerFullName ?? visit.BuyerName ?? "Client", 100, false);
+                AddTableLabel(row, "View Details for Address", 280, false); // Address not in Visit entity
 
                 // Action Buttons
                 var btnDetails = CreateSmallButton("Details", 500);
@@ -784,7 +775,7 @@ namespace EstateXpert.Presentation.Forms
             pnlVisitSchedule.Controls.Add(pnlVisitGrid);
         }
 
-        private Panel CreateVisitCard(VisitData visit)
+        private Panel CreateVisitCard(Visit visit)
         {
             var card = new Panel
             {
@@ -814,7 +805,7 @@ namespace EstateXpert.Presentation.Forms
 
             var lblAddress = new Label
             {
-                Text = visit.Address,
+                Text = "View Details for Address", // Address not in Visit entity
                 Font = new Font("Segoe UI", 9F),
                 ForeColor = clrTextSecondary,
                 Location = new Point(0, 25),
@@ -824,7 +815,7 @@ namespace EstateXpert.Presentation.Forms
             // Buyer Info
             var lblBuyer = new Label
             {
-                Text = $"Buyer: {visit.BuyerName}",
+                Text = $"Buyer: {visit.BuyerFullName ?? visit.BuyerName}",
                 Font = new Font("Segoe UI", 10F),
                 ForeColor = clrTextPrimary,
                 Location = new Point(0, 50),
@@ -843,7 +834,7 @@ namespace EstateXpert.Presentation.Forms
             // Date/Time
             var lblDateTime = new Label
             {
-                Text = visit.ScheduledDate.ToString("MMM dd, yyyy hh:mm tt"),
+                Text = visit.ScheduledDate?.ToString("MMM dd, yyyy hh:mm tt") ?? "--",
                 Font = new Font("Segoe UI", 10F, FontStyle.Bold),
                 ForeColor = clrAccentBlue,
                 Location = new Point(500, 0),
@@ -1083,16 +1074,7 @@ namespace EstateXpert.Presentation.Forms
         }
 
         // Data Classes
-        private class VisitData
-        {
-            public int VisitId { get; set; }
-            public string PropertyTitle { get; set; }
-            public string BuyerName { get; set; }
-            public string BuyerPhone { get; set; }
-            public DateTime ScheduledDate { get; set; }
-            public string Status { get; set; }
-            public string Address { get; set; }
-        }
+
 
         private class CommissionData
         {
@@ -1168,7 +1150,11 @@ namespace EstateXpert.Presentation.Forms
                 Font = new Font("Segoe UI", 10F, FontStyle.Bold),
                 Cursor = Cursors.Hand
             };
-            btnEditProfile.Click += (s, e) => MessageBox.Show("Profile editing feature coming soon!", "Settings", MessageBoxButtons.OK, MessageBoxIcon.Information);
+            btnEditProfile.Click += (s, e) => 
+            {
+                var dialog = new ProfileSettingsDialog();
+                dialog.ShowDialog(this);
+            };
 
             cardProfile.Controls.Add(btnEditProfile);
             cardProfile.Controls.Add(lblProfileDesc);
